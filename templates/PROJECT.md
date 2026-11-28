@@ -1,6 +1,6 @@
 # PROJECT.md — Project Identity, Objectives, Requirements & Development Standards
 
-<!-- AGENTIQUE AI | Specific Project Definition Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Project Definition Template | v1.1.0 -->
 <!-- Adopt this template in the target project root. Populate applicable project facts from authorized decisions and verified sources. This unconfigured template is not evidence of any real project's implementation or qualification. -->
 
 ## 1. Project identity
@@ -272,5 +272,101 @@ Keep PROJECT.md factual, current and scoped. Store durable approved objectives a
 - Align AGENTS.md project entry references and RoadMap acceptance conditions with this document when authorized. Keep project status and certification in their established authoritative records rather than creating conflicting sources of truth.
 - Use AI_RESEARCH.md for relevant evidence and current design research, AI_REASONING.md for resolving conflicts, AI_CODING.md for implementation and AI_OPTIMIZATION.md for lightweight engineering.
 - Do not claim a project has adopted, implemented or passed this standard merely because the template is published.
+
+## 14. Strategic competitive intelligence and market excellence — core project requirement
+
+### 14.1 Mandatory project-to-research collaboration
+
+PROJECT.md must use the actual current project report, supplied by the relevant AGENTIQUE AI roles, instructions and available tools, as the starting point for competitive intelligence. This is a central product-quality requirement, not merely optional visual inspiration. The goal is to combine the best relevant, evidenced practices of leading market solutions with the project's own identity and innovations, and to pursue demonstrable improvements without changing the approved mission.
+
+At initialization, before establishing or substantially redesigning a UI or UX, and at material product milestones where market changes or identified gaps warrant reassessment, PROJECT.md must invoke the applicable AI_RESEARCH.md methodology. For an explicit user request, perform the requested competitive analysis of functionality, UI, UX, backend, architecture, technology, performance or other scoped dimensions. For projects with a UI, competitive design research and evidence-based integration of suitable leading practices are default requirements even without a separate request. For projects without a UI, apply competitive research to their relevant product or technical dimensions. Do not create an unrelated interface or expand a narrow correction into a complete market audit.
+
+Obtain the most recent relevant project state from actual authorized sources. AGENTS.md establishes the workspace and instruction scope; RoadMap identifies the approved stage; RoadMapGuardian and Bureau provide actual established controls, findings and qualification evidence where present. AI_CODING.md contributes implementation and interface evidence; AI_REASONING.md supports analysis and selection; AI_OPTIMIZATION.md contributes measured resource and performance evidence. Existing architecture, source, tests, captures, reports and user decisions provide the product baseline. Reuse current valid findings rather than requesting or generating redundant reports.
+
+These documents are instructions, not autonomous processes by themselves. Coordinate real available agents or tools if supported and authorized; otherwise the current agent performs their applicable roles directly. Do not claim a separate agent was dispatched, a report was received, a research tool executed, or a competitor inspected unless supported by actual evidence.
+
+The project-to-research brief must identify the project name, product type, mission, intended audience, applicable market or geography, current capabilities and revision, relevant visual or technical baseline, authorized research dimensions, known weaknesses, differentiators, constraints, and the decision the findings must support. Use only the minimum necessary authorized project information; do not disclose confidential project material to external search, design or analysis services. Public search queries can describe the relevant product category without exposing proprietary plans.
+
+### 14.2 Discovery of the strongest competitors and analogous products
+
+AI_RESEARCH.md must identify multiple leading, relevant alternatives using current accessible market and technical evidence, rather than selecting arbitrary search results, merely popular products, or only products named in a prior report.
+
+- For an established market, identify the strongest direct competitors serving comparable users and objectives. Assess documented adoption, product capability, quality, maturity, relevant independent evaluations, demonstrable innovation, reliability or other appropriate evidence. Market leadership and best design or technology are distinct attributes.
+- For a new, emerging or apparently unprecedented concept, first investigate direct alternatives and prior art. If no direct competitor is found within the documented search scope, identify adjacent, derivative, analogous and component-level solutions that share relevant mechanisms, user journeys, product functions or technical constraints. Never conclude worldwide novelty merely because no exact match was retrieved.
+- For multidisciplinary products, identify the strongest specialists for each relevant dimension, even where no single competitor covers the complete product.
+- Select a diverse, sufficiently informative set of competitors, normally at least three when credible accessible alternatives exist. Do not manufacture a minimum number by including irrelevant products; disclose scarcity and search limitations. Extend coverage when additional evidence is likely to improve the decision.
+- Define what makes each competitor relevant and strong for this project. Distinguish documented leadership from a provisional assessment. Do not invent market share, rankings, private revenue, adoption, user counts, performance or proprietary capabilities.
+- Use reliable primary documentation, public product interfaces and demos, official release notes, public design materials, legitimate open-source repositories, independent benchmarks and relevant user evidence where available. Record versions, access dates, region, pricing tier and platform when they affect the comparison.
+
+### 14.3 Research dimensions and detailed competitive deliverables
+
+AI_RESEARCH.md must return an actionable, source-grounded competitive report to PROJECT.md, not merely links, brand names, screenshots or generic inspiration. The report must be detailed enough to guide authorized design or engineering decisions and must distinguish observed facts, supported inference, unknown internals and recommendations.
+
+Design, UI and UX analysis for applicable UI projects must examine relevant competitor details:
+
+| Dimension | Evidence and analysis expected |
+| --- | --- |
+| Visual identity | Branding approach, visual language, color relationships, icons and illustration patterns |
+| Design system | Semantic colors, typography, spacing, layout grid, component hierarchy and consistency |
+| Layout and navigation | Screen structure, information architecture, menus, discovery and route transitions |
+| Component design | Controls, cards, tables, dialogs, forms, states, feedback and errors |
+| Themes and localization | Light/dark/system behavior where available, multilingual layout, RTL and text expansion |
+| Responsive and native behavior | Breakpoints, mobile and desktop adaptations, platform interaction conventions |
+| UX and user journeys | Onboarding, primary workflows, task completion, friction, recovery and clarity |
+| Accessibility | Observable contrast, focus, keyboard access, readable typography and relevant interaction alternatives |
+| Visual performance | Observed responsiveness, loading patterns and animation behavior, with measurement conditions where available |
+| Strengths and weaknesses | What works, for whom, why it is relevant, and what should not be adopted |
+
+Use authorized public visual references or captures when tools allow and the analysis benefits. Identify the actual screen, source, observed state and date. Do not claim access to inaccessible interfaces or invent precise component dimensions, design tokens or internal design files. Where exact values cannot be determined, describe observable properties or clearly identify estimates. Use the design research ecosystems in Section 8.1 alongside product-specific competitive research.
+
+When the user or authorized project scope requires other dimensions, analyze them with the same evidence discipline:
+
+| Dimension | Evidence and analysis expected |
+| --- | --- |
+| Functional capabilities | Features, workflows, inputs, outputs, edge cases, integrations, limitations and meaningful differentiators |
+| Backend and architecture | Publicly documented components, APIs, protocols, data flows, deployment models and architectural trade-offs |
+| Implementation technologies | Verified open-source or publicly disclosed stacks, libraries, interfaces, compatibility and licenses |
+| Performance and resource efficiency | Comparable measured benchmarks, latency, throughput, footprint, energy and cost where evidence exists |
+| Security and privacy | Publicly documented security capabilities, trust boundaries, data handling and independently supported claims |
+| Product and market | Relevant positioning, audience fit, adoption evidence, pricing models, distribution and gaps |
+
+A public frontend does not prove the competitor's private backend implementation. Do not infer a proprietary database, infrastructure, algorithm, internal API, security architecture or source code from appearance alone. Label unknowns and inferences explicitly; prefer documented or legitimately inspectable evidence. Do not circumvent authentication, access controls, contractual restrictions or protections to obtain competitor material. No unauthorized probing, credential use, scraping of restricted data, reverse engineering contrary to applicable requirements, or acquisition of trade secrets.
+
+### 14.4 Research handoff contract
+
+Reuse existing authorized reports and evidence systems; no new storage service or administrative role is required. For material competitive investigations, return the following information in a concise but sufficiently detailed form:
+
+1. Project baseline, source revision, objectives, constraints and exact research dimensions.
+2. Research scope, date, sources consulted, direct and analogous competitors, and reasons for their selection.
+3. A competitor-by-dimension matrix distinguishing observed capabilities, documented claims, supported inference and unknowns.
+4. Detailed feature, design or technical findings, including concrete examples, applicable context and source references.
+5. Best relevant practices by dimension, weaknesses to avoid, gaps in the current project, and opportunities for original differentiation.
+6. Evidence quality, comparison limitations, unresolved contradictions, access restrictions, and licensing or implementation constraints.
+7. Actionable candidate improvements with expected user or engineering benefit, implementation dependencies, risks, resource implications and suggested acceptance checks.
+
+For each significant candidate, identify the source product, specific observed practice, evidence link or reference, why it is suitable for this project, required adaptation, affected current capability and a way to verify the improvement. Compare actual behavior where possible; do not substitute unsourced marketing adjectives for evidence.
+
+### 14.5 Best-of-market synthesis and integration
+
+PROJECT.md must analyze the returned research and actively apply the strongest suitable practices from multiple competitors within the approved project scope. The outcome must be a coherent original product, not a collage of competitor interfaces or an indiscriminate collection of features.
+
+- Compare the project baseline against each relevant leading practice. Classify the gap as already satisfied, candidate improvement, incompatible, out of scope or insufficient evidence.
+- Use AI_REASONING.md to determine what is genuinely better for the project's actual objectives, users and constraints. A feature being popular or present in a leading product is not sufficient justification. Resolve conflicts between competing patterns; select a coherent design or architectural direction.
+- Preserve the project's approved identity, originality, design philosophy, audience, functional contracts, localization, themes, security, privacy, portability and lightweight requirements.
+- Apply the best compatible design, UI and UX patterns to the project's own original implementation. Improve existing components rather than duplicating them. Use AI_CODING.md for source discovery, implementation and verification, and AI_OPTIMIZATION.md to prevent unnecessary complexity, dependencies and resource use.
+- Reuse third-party implementation only when access, license, attribution, compatibility and authorization permit it. Do not copy protected visual assets, proprietary source, confidential backend details, trademarks or a competitor's distinctive identity. Extract and adapt legitimate design principles and functional ideas, and create original assets and code as required.
+- Integrate suitable improvements directly when they are already within the authorized development scope and applicable RoadMap, Guardian and Bureau constraints. Do not stop at a list of recommendations when feasible implementation is authorized. If a candidate introduces a new objective, material feature, paid service, architectural change or other scope expansion requiring approval, record it as a proposal for the authorized decision process instead of silently adopting it.
+- Reject unsuitable practices even if they are used by market leaders, and preserve a justified project-specific advantage when it already performs better on a relevant criterion.
+- Pursue original improvements beyond the observed alternatives where justified by identified needs, evidence and feasibility. Do not claim superiority over the market without appropriate comparative evidence.
+
+Example: if one competitor has a clearer navigation pattern, another offers a more usable theme selector, and a third provides stronger error feedback, PROJECT.md must evaluate and adapt the compatible strengths into one original, consistent interface. It must not copy the competitors' visual identities or add three separate competing navigation systems. Verify the integrated result against project usability, accessibility, localization, theme, performance and functional requirements.
+
+### 14.6 Verification, evolution and synchronization
+
+After authorized integration, verify affected functionality, design quality, accessibility, relevant UX flows, security, resource usage and regression conditions using proportionate actual evidence. Compare against the previous project baseline and relevant competitor evidence where comparable. Do not call the project the best, fastest or most advanced unless the specific claim is supported by sufficiently comparable evidence and appropriately bounded.
+
+Update PROJECT.md only for approved durable requirement changes. Record the adopted improvements, rationale and actual verification in existing project records; synchronize eligible completed, tested and appropriately qualified changes locally and remotely according to Section 11. Reuse research while it remains current and applicable; refresh affected findings at meaningful development milestones, after material market changes become relevant, or upon authorized request. Do not repeat the full market study for every minor task or create an unrequested background monitoring service.
+
+If actual project reports, competitive sources, inspection tools, authorized integration capabilities or qualification evidence are unavailable, report the precise limitation and complete the feasible portion. Research completed does not imply implementation completed; implementation completed does not imply competitive advantage demonstrated. This requirement is satisfied by useful, lawful, evidence-grounded research and actual integration of relevant authorized improvements, not by merely producing a market report.
 
 This template is intended to be copied and adapted to each authorized project. The repository initialization and synchronization requirements are instructions for agents with actual local and remote capabilities, not executable Git automation. Missing tool access, required consent or unavailable evidence must be reported rather than simulated.
