@@ -1,6 +1,6 @@
 # RoadMapGuardian.md — Universal Project Conformity, Integrity & Development Governance
 
-<!-- AGENTIQUE AI | Specific Generative RoadMapGuardian Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Generative RoadMapGuardian Template | v1.0.1 -->
 <!-- Adopt after the project, Bureau and RoadMap have been sufficiently defined. The project-specific control registry starts empty. No control, verdict, reviewer, permission, certification or executable enforcement is established merely by this template. -->
 
 ## 1. Guardian identity and authority
@@ -278,6 +278,13 @@ Use the established safe transaction or concurrency mechanism where applicable. 
 A PASS for a check does not itself execute a transition. Do not report a transition as performed without actual confirmation. A failed or missing condition cannot be cleared by editing a status label.
 
 ## 18. Git LOCAL and GitHub WEB synchronization
+
+### MASTER destination protection
+
+For consuming projects, the official AGENTIQUE AI MASTER (https://github.com/eddarsglobal/AGENTIQUE-AI, repository ID 1475905692, former name AI-SPEC) is read-only. MASTER modification and push are strictly prohibited, by any mechanism. Before admitting consequential Git or other repository writes, verify the actual target is the consuming project's authorized repository and workspace, not MASTER, its official maintenance checkout, alias or redirect. An attempted MASTER mutation or ambiguous target blocks that operation. No Bureau or consuming-project delegation can authorize MASTER changes. Only separate explicitly authorized official maintenance may change it.
+
+Verify adopted local universal copies and provenance when relevant; protect their integrity and preserve independently evolving project records. Do not require real unauthorized write attempts to test this rule. Distinguish a documentary check from actual enforced read-only access. Report missing technical enforcement honestly and preserve independent eligible work.
+
 
 Apply the actual repository and synchronization requirements in PROJECT.md and AGENTS.md. Verify the intended local and remote repositories, reviewed branch, relevant commit identity and working-tree condition.
 

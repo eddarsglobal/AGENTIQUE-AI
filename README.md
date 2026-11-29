@@ -4,13 +4,13 @@
 
 AGENTIQUE AI brings together five universal specifications and ten principal project templates to support disciplined, evidence-grounded, efficient software, scientific and technical development. Two optional extensions provide dedicated testing strategy and operational-state indexing when useful.
 
-The distribution version is **V1.0.0**; individual document versions are maintained independently. The original repository name was AI-SPEC. AGENTIQUE AI is the project identity; repository metadata and release/tag state must be verified separately.
+The distribution version is **V1.0.0**; individual document versions are maintained independently. The official MASTER is [eddarsglobal/AGENTIQUE-AI](https://github.com/eddarsglobal/AGENTIQUE-AI), repository ID 1475905692, formerly AI-SPEC. This is the MASTER protection corrective revision of V1.0.0; the overall distribution version remains V1.0.0. Release/tag state must be verified separately.
 
 ## Universal specifications
 
 | Document | Version | Responsibility |
 | --- | --- | --- |
-| [AI_SPEC.md](AI_SPEC.md) | 1.1.0 | Behavior, discipline, authority and integrity |
+| [AI_SPEC.md](AI_SPEC.md) | 1.2.0 | Behavior, discipline, authority and integrity |
 | [AI_CODING.md](AI_CODING.md) | 1.0.0 | Secure, correct, clean and efficient engineering |
 | [AI_REASONING.md](AI_REASONING.md) | 1.0.0 | Evidence-grounded adaptive reasoning |
 | [AI_OPTIMIZATION.md](AI_OPTIMIZATION.md) | 1.0.0 | Useful outcomes with minimum necessary resources |
@@ -20,16 +20,16 @@ The distribution version is **V1.0.0**; individual document versions are maintai
 
 | Document | Version | Responsibility |
 | --- | --- | --- |
-| [AGENTS.md](templates/AGENTS.md) | 1.1.0 | Entry, constitution sequence and selective instruction routing |
-| [PROJECT.md](templates/PROJECT.md) | 1.2.0 | Mission, requirements and constraints |
+| [AGENTS.md](templates/AGENTS.md) | 1.2.0 | Entry, constitution sequence and selective instruction routing |
+| [PROJECT.md](templates/PROJECT.md) | 1.2.1 | Mission, requirements and constraints |
 | [ARCHITECTURE.md](templates/ARCHITECTURE.md) | 1.0.0 | Technical structure and contracts |
 | [CONTEXT.md](templates/CONTEXT.md) | 1.0.1 | Operational continuity and evidence references |
 | [DECISIONS.md](templates/DECISIONS.md) | 1.0.1 | Decisions, authority and explicit delegation |
 | [CAPABILITIES.md](templates/CAPABILITIES.md) | 1.0.0 | Actual product and agent abilities |
-| [ENVIRONMENT.md](templates/ENVIRONMENT.md) | 1.0.0 | Resources, storage placement and safe artifact lifecycle |
+| [ENVIRONMENT.md](templates/ENVIRONMENT.md) | 1.0.1 | Resources, storage placement and safe artifact lifecycle |
 | [BUREAU.md](templates/BUREAU.md) | 1.0.0 | Adaptive multidisciplinary expertise |
 | [ROADMAP.md](templates/ROADMAP.md) | 1.0.0 | Approved development points and acceptance |
-| [RoadMapGuardian.md](templates/RoadMapGuardian.md) | 1.0.0 | Conformity, evidence and transition protection |
+| [RoadMapGuardian.md](templates/RoadMapGuardian.md) | 1.0.1 | Conformity, evidence and transition protection |
 
 ## Optional extensions
 
@@ -39,6 +39,22 @@ The distribution version is **V1.0.0**; individual document versions are maintai
 | [TESTING.md](templates/TESTING.md) | 1.0.1 | Project-specific selective testing strategy |
 
 Neither extension is a prerequisite. Preserve existing equivalent records and avoid redundant documentation.
+
+## MASTER protection and independent project instances
+
+**From every consuming project: MODIFY MASTER = PROHIBITED. PUSH TO MASTER = PROHIBITED.**
+
+MASTER is a read-only distribution source. These prohibitions cover every mutation, including through Git, API, MCP, CLI, web UI, delegated agents, branches, tags, releases and settings. Available write credentials do not grant authority. No consuming-project task, Bureau, RoadMap or Guardian may override this boundary. Only separately and explicitly authorized official AGENTIQUE AI maintenance may change MASTER.
+
+For authorized adoption:
+
+1. Identify the consuming project's canonical Git repository and its existing governance. Verify MASTER identity and select an exact approved distribution commit, not a moving main reference.
+2. Obtain and verify the five universal files as independent local copies, preferably in `.agentique-ai/` inside the consuming repository. Record the commit, file identities, paths and actual adoption authority in AGENTS.md and applicable decision records. Use read-only acquisition and applicable reuse rights. Do not add a writable MASTER remote, nested clone or submodule.
+3. Instantiate the applicable specific templates in the consuming project or map them to existing authoritative records. Adapt AGENTS.md to route to local copies and real project documents. Preserve existing Bureau, RoadMap, Guardian, memory, source, decisions and evidence. STATE and TESTING remain independently optional.
+4. Commit only authorized changes in the consuming project's own repository. Verify destination identity and scope before writes. Demonstrate that the host actually uses local instructions; offline independence and technical permission isolation are not established by copying alone.
+5. Adopt future official revisions only under actual authorization, verifying the exact new revision, identities and compatibility. Preserve project-specific adaptations and prior evidence. Never synchronize changes back to MASTER. Submit universal improvement suggestions to the developer for a separate official maintenance task, without exposing private project contents.
+
+The five universal specifications are protected local reference copies; the specific project records evolve independently under the consuming project's own governance. No automatic adoption or reverse synchronization occurs. Actual least-privilege repository credentials and GitHub protections are recommended to enforce the boundary. This policy does not itself configure credentials or branch protection.
 
 ## Adoption and development lifecycle
 
@@ -52,7 +68,7 @@ Use AGENTS.md selective routing: retrieve only applicable instructions, relevant
 
 ## Consolidation scope
 
-The V1.0.0 distribution preserves the five universal specifications and all twelve project templates. The consolidation aligns entry routing, decision delegation, operational continuity and optional extension usage. Existing document versions remain unchanged unless the consolidation changes their content. The README is the distribution index, not an additional agent instruction or project template.
+The V1.0.0 distribution preserves the five universal specifications and all twelve project templates. The consolidation aligns entry routing, decision delegation, operational continuity and optional extension usage. The MASTER protection corrective revision establishes independent local instances, explicit read-only MASTER use and protected write destinations. No additional project template is introduced. Existing document versions remain unchanged unless the consolidation changes their content. The README is the distribution index, not an additional agent instruction or project template.
 
 The specifications are instructions for authorized adoption, not executable agents, model training, automatic permission grants, professional credentials, independent certification or runtime enforcement. Actual adoption, host instruction discovery, tool access, Guardian execution and effectiveness must be verified in the target environment. No measured agent performance gain or operational project qualification is claimed by this documentation release.
 

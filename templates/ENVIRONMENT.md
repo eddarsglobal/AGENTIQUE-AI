@@ -1,6 +1,6 @@
 # ENVIRONMENT.md — Development Environment, Resource & Storage Lifecycle Intelligence
 
-<!-- AGENTIQUE AI | Specific Living Development Environment Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Living Development Environment Template | v1.0.1 -->
 <!-- Adopt in the target project. Resolve applicable placeholders through actual authorized inspection and developer instructions. Unresolved fields are unknown, not permissions, paths to execute, or evidence. -->
 
 ## 1. Environment identity and authority
@@ -142,6 +142,12 @@ Where practical, identify project, version or revision, artifact type and releva
 Before creating or extracting large artifacts, verify actual destination, available storage, permissions and the effect on the operating-system volume and any other affected volume. Avoid accidental duplicate extraction, repeated download and redundant build output.
 
 Never relocate a repository, application, model store or developer-owned file solely to improve storage organization.
+
+### Local AGENTIQUE AI instruction resources
+
+Keep adopted universal specifications as verified independent project-local resources inside the authorized canonical repository (default `.agentique-ai/`, or an existing suitable location). Record exact source revision, content identities and paths in AGENTS.md and existing applicable records. Retrieve once per authorized adoption when needed, then reuse local copies. Do not require a permanently connected MASTER, shared mutable checkout, nested Git clone or repeated download. These active instruction copies and their provenance are protected project resources, not obsolete caches; never delete them through cleanup.
+
+The official MASTER https://github.com/eddarsglobal/AGENTIQUE-AI (ID 1475905692, formerly AI-SPEC) is read-only from consuming projects. Modification and push are strictly prohibited, including indirect mutation and writes through other tools or agents. Do not install a writable MASTER remote into the consuming project. Use actual read-only credentials where available and verify destinations; do not claim enforced access isolation from this document alone. Authorized adoption updates must preserve local project-specific records and the approved version until successful verification; no automatic upstream or reverse synchronization.
 
 ## 10. Developer location priority
 

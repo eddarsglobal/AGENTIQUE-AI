@@ -1,6 +1,6 @@
 # PROJECT.md — Project Identity, Objectives, Requirements & Development Standards
 
-<!-- AGENTIQUE AI | Specific Project Definition Template | v1.2.0 -->
+<!-- AGENTIQUE AI | Specific Project Definition Template | v1.2.1 -->
 <!-- Adopt this template in the target project root. Populate applicable project facts from authorized decisions and verified sources. This unconfigured template is not evidence of any real project's implementation or qualification. -->
 
 ## 1. Project identity
@@ -37,6 +37,13 @@ Apply AI_SPEC.md for behavior, scope and authority; AI_CODING.md for implementat
 Describe outcomes, not arbitrary implementation steps. Preserve the approved mission and non-goals. Do not introduce features, infrastructure, additional providers or dependencies merely because they appear in this template. Where a default below applies, implement it unless an explicit authorized project decision or applicable higher-priority constraint specifies otherwise. Record genuine exceptions and their impact; do not reinterpret implementation difficulty as an authorized exception.
 
 ## 3. Repository initialization — EddarsGlobal standard
+
+### Independent AGENTIQUE AI instance and MASTER protection
+
+The official AGENTIQUE AI MASTER at https://github.com/eddarsglobal/AGENTIQUE-AI (repository ID 1475905692, formerly AI-SPEC) is a read-only acquisition source for consuming projects. MASTER modification and push are strictly prohibited from consuming-project work, regardless of available credentials or tools. No API, MCP, CLI, branch, release, settings, delegated-agent or indirect mutation is permitted. Only separately authorized AGENTIQUE AI maintenance may change it.
+
+Adopt a verified pinned independent instance inside this project's own canonical Git repository, preferably with five protected universal specification copies in `.agentique-ai/` and locally adapted project records. Record the adopted revision, file identities, actual paths and authority in AGENTS.md and applicable existing decisions. Preserve existing project governance and historical evidence instead of overwriting them with templates. Develop this project's specific files under its own authority, without reverse synchronization or permanent upstream dependence. Review and authorize future adoption updates explicitly; do not silently replace specifications or local project knowledge. Verify actual Git write destination is this project, not MASTER or its aliases. Propose universal improvements to the developer for separate maintenance without transmitting private project content to MASTER.
+
 
 At the very beginning of each new project, establish both its remote GitHub repository and its local Git repository as part of project initialization, before substantive implementation. This standing project standard applies within actual permissions and the authorized project scope; it does not grant unavailable access or authorize disclosure of private content.
 
