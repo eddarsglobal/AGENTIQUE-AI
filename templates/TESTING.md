@@ -1,6 +1,6 @@
 # TESTING.md — Intelligent Testing, Validation & Regression Strategy
 
-<!-- AGENTIQUE AI | Specific Living Testing Strategy Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Living Testing Strategy Template | v1.0.1 -->
 <!-- Adopt in the target project. Resolve applicable placeholders using actual requirements, source, tests, environments and authorized evidence. Unconfigured entries are not tests, successful results or permissions. -->
 
 ## 1. Testing identity and authority
@@ -16,9 +16,9 @@
 | Established qualification authority | `{{QUALIFICATION_AUTHORITY}}` |
 | Known execution limitations | `{{EXECUTION_LIMITATIONS}}` |
 
-TESTING.md defines the project-specific strategy for deciding what to verify, selecting appropriate tests, creating missing checks, executing authorized tests, diagnosing failures, protecting regressions and preserving valid evidence. It is not itself an executable testing engine or a new certification authority.
+TESTING.md defines the project-specific strategy for deciding what to verify, selecting appropriate tests, creating missing checks, executing authorized tests, diagnosing failures, protecting regressions and preserving valid evidence. It is not itself an executable testing engine or a new certification authority. TESTING.md is an optional extension; STATE.md is also optional and not a prerequisite. Use the existing applicable test strategy and primary evidence records when they are sufficient.
 
-AGENTS.md governs entry and adopted instructions; PROJECT.md governs requirements and constraints; ARCHITECTURE.md governs component relationships; DECISIONS.md preserves actual decision authority; STATE.md indexes current observed results; CONTEXT.md preserves continuity and historical evidence. RoadMap, RoadMapGuardian and Bureau retain their actual established sequencing, conformity, review and qualification roles.
+AGENTS.md governs entry and adopted instructions; PROJECT.md governs requirements and constraints; ARCHITECTURE.md governs component relationships; DECISIONS.md preserves actual decision authority; STATE.md, when adopted, indexes current observed results; CONTEXT.md preserves continuity and historical evidence. RoadMap, RoadMapGuardian and Bureau retain their actual established sequencing, conformity, review and qualification roles.
 
 Apply the adopted AI_SPEC.md, AI_CODING.md, AI_REASONING.md, AI_OPTIMIZATION.md and AI_RESEARCH.md through AGENTS.md. Respect higher-priority instructions, mandatory safety, security, privacy and legal requirements, actual tool permissions, financial authorization and device-access boundaries. Testing scope does not independently authorize installation, destructive operations, physical activation, external service use or production changes.
 
@@ -52,7 +52,7 @@ Before creating a test or selecting a command, inspect the actual source, test t
 - Search for semantically equivalent test cases, fixtures, assertions, mocks, harnesses and reusable helpers across the relevant source tree. Follow AI_CODING.md source-discovery rules.
 - Identify what existing tests actually assert, including negative behavior and side effects; a test name or test count is not proof of coverage.
 - Establish available supported toolchains, test runners, versions, permissions and required dependencies before proposing new installations.
-- Recover previous relevant failures and successful results through CONTEXT.md and STATE.md. Check whether the subject and validity conditions remain applicable.
+- Recover previous relevant failures and successful results through CONTEXT.md, primary evidence and STATE.md if adopted. Check whether the subject and validity conditions remain applicable.
 - Identify mandatory CI, RoadMap, Guardian, Bureau or release checks that cannot be omitted by an ordinary selective-testing decision.
 - Verify historical commands against the current repository, target, side effects and authority before execution. Do not execute copied commands merely because they exist in a report.
 
@@ -369,7 +369,7 @@ A reused result must be labeled as reused evidence, not newly executed PASS. Rep
 
 ## 22. Test integrity, evidence and anti-manipulation
 
-Use the existing project evidence mechanisms and STATE.md state vocabulary. Record sufficient details for material results:
+Use the existing project evidence mechanisms and applicable project state vocabulary, including STATE.md if adopted. Record sufficient details for material results:
 
 | Evidence field | Required content where applicable |
 | --- | --- |
@@ -415,7 +415,7 @@ During an authorized material increment:
 3. Select or generate the smallest sufficient justified verification set.
 4. Execute feasible authorized checks, diagnose failures and apply scoped corrections.
 5. Reverify affected behavior and retain valid unaffected evidence.
-6. Update the applicable test sources, strategy, STATE.md results, CONTEXT.md lessons and governance references as needed.
+6. Update the applicable test sources, strategy, current result records (STATE.md if adopted), CONTEXT.md lessons and governance references as needed.
 7. Synchronize eligible completed, tested and appropriately qualified changes under PROJECT.md and AGENTS.md, verifying actual local and remote status.
 
 Use this reporting contract for material work:

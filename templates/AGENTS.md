@@ -1,6 +1,6 @@
 # AGENTS.md — Project Entry & Agent Initialization
 
-<!-- AGENTIQUE AI | Specific Project Instruction Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Project Instruction Template | v1.1.0 -->
 <!-- TEMPLATE: Copy to the target repository root, resolve applicable placeholders using verified project facts, remove irrelevant entries, and adopt as authorized project instructions. Do not treat this unconfigured copy as a description of a real project. -->
 
 ## 1. Project identity and scope
@@ -23,15 +23,15 @@ Unresolved placeholders are unknown facts, not literal paths, commands, permissi
 
 Follow applicable higher-priority instructions, mandatory safety, security, privacy and legal requirements, and actual tool permissions. Within those limits, the latest explicit authorized user objective and decisions govern the task. Apply established project governance and conventions within the authorized scope. Agent proposals do not constitute user decisions or additional permissions.
 
-The following AGENTIQUE AI documents are referenced at a reproducible repository revision. They are adopted when this project file is authorized by the project maintainer, subject to applicable higher-priority instructions and actual access.
+This template belongs to AGENTIQUE AI V1.0.0. The overall distribution version is distinct from individual document revisions. The following universal documents are referenced at a reproducible repository revision. They are adopted when this project file is authorized by the project maintainer, subject to applicable higher-priority instructions and actual access.
 
 | Document | Version | When applicable |
 | --- | --- | --- |
-| [AI_SPEC.md](https://github.com/eddarsglobal/AI-SPEC/blob/4e16716986873494a566a0bacb5db7d80d02655a/AI_SPEC.md) | 1.1.0 | All authorized project tasks: behavior, scope, consent, continuity and delivery |
-| [AI_CODING.md](https://github.com/eddarsglobal/AI-SPEC/blob/4e16716986873494a566a0bacb5db7d80d02655a/AI_CODING.md) | 1.0.0 | Software engineering, tests, changes and code review |
-| [AI_REASONING.md](https://github.com/eddarsglobal/AI-SPEC/blob/4e16716986873494a566a0bacb5db7d80d02655a/AI_REASONING.md) | 1.0.0 | Analysis, diagnosis, inference, decisions and problem solving |
-| [AI_OPTIMIZATION.md](https://github.com/eddarsglobal/AI-SPEC/blob/4e16716986873494a566a0bacb5db7d80d02655a/AI_OPTIMIZATION.md) | 1.0.0 | Resource, performance, cost and execution optimization |
-| [AI_RESEARCH.md](https://github.com/eddarsglobal/AI-SPEC/blob/4e16716986873494a566a0bacb5db7d80d02655a/AI_RESEARCH.md) | 1.0.0 | Research, evidence acquisition, experimentation and discovery |
+| [AI_SPEC.md](https://github.com/eddarsglobal/AI-SPEC/blob/0f26d4f1b48631d2149d6bbb225828d8d8d9d95f/AI_SPEC.md) | 1.1.0 | All authorized project tasks: behavior, scope, consent, continuity and delivery |
+| [AI_CODING.md](https://github.com/eddarsglobal/AI-SPEC/blob/0f26d4f1b48631d2149d6bbb225828d8d8d9d95f/AI_CODING.md) | 1.0.0 | Software engineering, tests, changes and code review |
+| [AI_REASONING.md](https://github.com/eddarsglobal/AI-SPEC/blob/0f26d4f1b48631d2149d6bbb225828d8d8d9d95f/AI_REASONING.md) | 1.0.0 | Analysis, diagnosis, inference, decisions and problem solving |
+| [AI_OPTIMIZATION.md](https://github.com/eddarsglobal/AI-SPEC/blob/0f26d4f1b48631d2149d6bbb225828d8d8d9d95f/AI_OPTIMIZATION.md) | 1.0.0 | Resource, performance, cost and execution optimization |
+| [AI_RESEARCH.md](https://github.com/eddarsglobal/AI-SPEC/blob/0f26d4f1b48631d2149d6bbb225828d8d8d9d95f/AI_RESEARCH.md) | 1.0.0 | Research, evidence acquisition, experimentation and discovery |
 
 - Recover AI_SPEC and the applicable domain instructions using already available authorized copies or permitted retrieval. Reuse a verified copy at the pinned revision. Retrieve relevant sections with sufficient surrounding context; do not discard applicable mandatory rules to save tokens.
 - Do not load every complete document indiscriminately, re-fetch unchanged copies for every task, install a new service, or bypass an offline or network restriction. If a necessary reference is inaccessible, disclose the limitation and perform safe feasible work under available instructions.
@@ -41,14 +41,21 @@ The following AGENTIQUE AI documents are referenced at a reproducible repository
 
 ## 3. Project navigation and governance
 
-Configure the actual locations below. The names in the first three rows are conventional AGENTIQUE AI names, not a requirement to create missing files or roles.
+Configure the actual locations below. The ten principal project templates are available in the AGENTIQUE AI distribution; use the ones applicable to the adopted project governance. For a new project adopting the complete AGENTIQUE AI governance model, follow the constitution sequence below. For existing projects, discover and preserve the actual established records, paths and stronger controls.
 
 | Resource | Verified path or reference | Purpose |
 | --- | --- | --- |
 | RoadMap | `{{ROADMAP_PATH_OR_NOT_APPLICABLE}}` | Authorized objectives, milestones, dependencies and acceptance conditions |
 | RoadMapGuardian | `{{GUARDIAN_PATH_OR_NOT_APPLICABLE}}` | Established conformity controls, constraints and admission rules |
 | Bureau | `{{BUREAU_PATH_OR_NOT_APPLICABLE}}` | Established assistance, review and qualification roles |
+| PROJECT.md | `{{PROJECT_REFERENCE}}` | Approved mission, requirements and constraints |
 | Architecture | `{{ARCHITECTURE_REFERENCE}}` | Components, interfaces, boundaries and invariants |
+| CONTEXT.md | `{{CONTEXT_REFERENCE}}` | Current handoff, operational memory and historical evidence links |
+| DECISIONS.md | `{{DECISIONS_REFERENCE}}` | Actual decisions, approvals and delegation |
+| CAPABILITIES.md | `{{CAPABILITIES_REFERENCE}}` | Product and agent capabilities, prerequisites and limits |
+| ENVIRONMENT.md | `{{ENVIRONMENT_REFERENCE}}` | Actual tools, resources, destinations and safe artifact lifecycle |
+| STATE.md (optional) | `{{STATE_REFERENCE_OR_NOT_ADOPTED}}` | Evidence-bound current status index when useful |
+| TESTING.md (optional) | `{{TESTING_REFERENCE_OR_NOT_ADOPTED}}` | Project-specific test strategy when useful |
 | Source | `{{SOURCE_PATHS}}` | Implementation and existing reusable capabilities |
 | Tests | `{{TEST_PATHS}}` | Existing test suites, fixtures and acceptance checks |
 | Build / dependencies | `{{BUILD_AND_DEPENDENCY_REFERENCES}}` | Actual toolchain, manifests and lockfiles |
@@ -61,7 +68,34 @@ Where established:
 - **Guardian** evaluates compliance and admission using its actual defined controls. Do not reinterpret an unresolved restriction as a pass.
 - **Bureau** assists, reviews or qualifies according to its documented roles and actual capabilities. A simulated review, proposed role or agent self-review is not evidence of independent execution or certification.
 - Maintain consistency between actual source, verified evidence and the relevant governance documents when authorized. Do not mark a milestone complete, change admission state or remove an unresolved requirement without the applicable evidence and authority.
-- If governance is absent or not applicable, use established project conventions. Do not create RoadMap, Guardian, Bureau or administrative stages merely to satisfy this template.
+- If governance is absent or not applicable in an existing project, use established project conventions; introduce new governance only when authorized. Do not create a parallel RoadMap, Guardian or Bureau. Resolve the exact canonical path, including case (ROADMAP.md or an established RoadMap.md); never create a second file just because the spelling differs.
+- Every substantive amendment to an approved RoadMap requires developer confirmation before application, unless valid explicit delegation recorded in DECISIONS.md covers it. Ordinary implementation choices and truthful status/evidence updates that do not change approved obligations remain autonomous. Guardian technical verdicts do not confer new authority.
+
+### New-project constitution and adoption order
+
+1. Discuss the project with the developer and establish sufficient PROJECT.md identity, type, category, objectives, requirements and constraints. Apply the five universal specifications as authorized; do not invent unknown project facts.
+2. Constitute BUREAU.md with project-specific specialist disciplines and truthful participation types. Start with an empty roster; identify actual competence gaps. AI perspectives do not establish independent professional participation.
+3. Under the Bureau's assistance, construct ROADMAP.md with project-specific points, dependencies, acceptance conditions and the intended path from initialization to authorized production. Start with an empty milestone register. Obtain developer confirmation or verify an explicit recorded delegation for adoption.
+4. Constitute RoadMapGuardian.md from the approved requirements and RoadMap, using an initially empty project-specific control register. Establish its actual mandate and evidence requirements before controlled progression. Reuse a compatible verified executable Guardian where available; otherwise identify documentary review honestly. No Markdown file provides executable enforcement.
+5. Populate the other applicable principal records from actual project facts and evidence as useful during initialization and development. STATE.md and TESTING.md are optional extensions, not prerequisites; use equivalent existing records rather than create duplicate authorities.
+6. Execute and continue the authorized RoadMap under the Bureau's assistance and the Guardian's before/during/after controls. Preserve actual authority, prior valid work, user data and required evidence. Do not silently replace an existing approved plan when adopting this distribution.
+
+### Selective document routing
+
+Use the smallest sufficient context for the current task. Read applicable authority, constraints and control conditions regardless of task size; retrieve domain methods and project records only as relevant, with enough surrounding context to preserve mandatory rules.
+
+| Task | Primary records and applicable universal methods |
+| --- | --- |
+| Every task | AGENTS.md; relevant AI_SPEC.md obligations; current applicable developer decisions and project boundaries |
+| Initialization / requirements | PROJECT.md, AI_REASONING.md, AI_RESEARCH.md; BUREAU.md then ROADMAP.md then RoadMapGuardian.md when adopting complete governance |
+| Resume / next milestone | CONTEXT.md, canonical RoadMap, Guardian conditions, relevant DECISIONS.md and Bureau expertise |
+| Code / integration / correction | AI_CODING.md, relevant ARCHITECTURE.md and CAPABILITIES.md, current acceptance conditions; AI_REASONING.md and AI_OPTIMIZATION.md as applicable |
+| Research / market / scientific work | AI_RESEARCH.md, AI_REASONING.md, PROJECT.md, relevant Bureau and capability evidence |
+| Resources / build / storage | ENVIRONMENT.md, AI_OPTIMIZATION.md, actual tool and artifact requirements |
+| Tests / qualification / release | AI_CODING.md, actual RoadMap and Guardian controls, Bureau review and primary evidence; TESTING.md and STATE.md only if adopted |
+| RoadMap amendment / consequential decision | DECISIONS.md, BUREAU.md, ROADMAP.md, RoadMapGuardian.md and applicable PROJECT.md scope |
+
+Use existing verified copies, targeted retrieval, stable evidence references and summaries that retain necessary constraints. Do not load all seventeen complete documents on every task. Do not assume automatic host discovery, independent agents, background monitoring or permissions. If required records are unavailable, report the specific limitation and continue independent authorized work.
 
 ## 4. Project entry protocol
 
@@ -104,7 +138,7 @@ When a documented command is missing or obsolete, inspect available project defi
 - Operations requiring additional authorization: `{{RESTRICTED_OPERATIONS}}`.
 - Test targets, safety limits and required evidence: `{{QUALIFICATION_CONSTRAINTS}}`.
 
-Preserve working features, user changes, untracked source, active artifacts, credentials and evidence. Never infer permission to destroy data, overwrite work, change security controls, provision resources, spend money, publish private content or deploy from a general development objective. Use safe scoped operations; obtain required consent only where actually necessary. Unknown project-specific boundaries are not permission to proceed with sensitive actions.
+Preserve working features, user changes, untracked source, active artifacts, credentials and evidence. Apply ENVIRONMENT.md where adopted: respect the developer's destination, otherwise use suitable authorized Documents, Downloads or Desktop locations; periodically assess and remove only verified eligible obsolete artifacts under actual authority. Never modify local Git repositories or GitHub remote content during cleanup. No fixed universal free-space target is imposed. Never infer permission to destroy data, overwrite work, change security controls, provision resources, spend money, publish private content or deploy from a general development objective. Use safe scoped operations; obtain required consent only where actually necessary. Unknown project-specific boundaries are not permission to proceed with sensitive actions.
 
 ## 7. Development and continuation
 
@@ -126,7 +160,7 @@ Preserve working features, user changes, untracked source, active artifacts, cre
 
 ## 9. Qualification and definition of done
 
-Use the project's actual acceptance conditions: `{{DEFINITION_OF_DONE_REFERENCE}}`.
+Use the project's actual acceptance conditions: `{{DEFINITION_OF_DONE_REFERENCE}}`. Where the Guardian is established, obtain its actual scoped verdict for required gates; PASS applies only to evaluated conditions, REMEDIATE and BLOCK do not admit the affected transition. Record documentary review separately from executed enforcement. Never infer independent certification.
 
 Before declaring completion, apply the relevant checks, not an invented universal test matrix:
 
@@ -149,6 +183,6 @@ Do not repeat the entire project history or require the user to perform work tha
 
 Keep this file short, factual, project-specific and current. Store detailed architecture, evolving milestone state, technical evidence and specialized instructions in their established authoritative documents; reference them instead of copying them. Change this file only as authorized when project identity, rules, command contracts or reference versions actually change.
 
-When adopting this template, resolve all applicable placeholders, remove irrelevant rows and confirm the referenced commands and governance paths against the real repository. Unknown or not-applicable entries must be explicitly identified when material. Do not include credentials, private machine paths or unnecessary personal details in a public copy.
+When adopting this template, resolve all applicable placeholders, remove irrelevant rows and confirm the referenced commands and governance paths against the real repository. Prefer the project's pinned adopted specification references; the original repository URL may redirect following a rename. Update canonical remote references only after verifying the actual new repository identity. Do not silently switch to an unpinned moving revision. Unknown or not-applicable entries must be explicitly identified when material. Do not include credentials, private machine paths or unnecessary personal details in a public copy.
 
 Format reference: [AGENTS.md](https://agents.md/) and [Codex project instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md). Automatic discovery and context limits depend on the actual agent/runtime; do not assume every provider automatically loads this file or its linked documents.

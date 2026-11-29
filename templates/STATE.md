@@ -1,6 +1,6 @@
 # STATE.md — Verified Project State & Operational Status Intelligence
 
-<!-- AGENTIQUE AI | Specific Living Project State Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Living Project State Template | v1.0.1 -->
 <!-- Adopt in the target project. Populate from actual authorized observations and authoritative records. Unresolved placeholders are unknown, not successful checks, instructions or permissions. -->
 
 ## 1. State identity and scope
@@ -16,7 +16,7 @@
 | Authoritative evidence references | `{{EVIDENCE_REFERENCES}}` |
 | Known limits of observation | `{{OBSERVATION_LIMITS}}` |
 
-STATE.md is the project's compact, evidence-grounded inventory of what actually exists, what has been verified, what works in each relevant environment, what remains unverified and what is blocked. It provides an as-of snapshot, not a guarantee of continuous real-time monitoring.
+STATE.md is the project's compact, evidence-grounded inventory of what actually exists, what has been verified, what works in each relevant environment, what remains unverified and what is blocked. It provides an as-of snapshot, not a guarantee of continuous real-time monitoring. STATE.md is an optional extension to AGENTIQUE AI V1.0.0. Use it only when a dedicated consolidated read model adds value beyond CONTEXT.md and existing primary records. TESTING.md is independently optional; neither extension is a prerequisite for the other or for the principal governance model.
 
 The purpose is accurate development continuation, operational diagnosis, qualification and informed decisions. Do not replace actual evidence with optimistic status labels, invented progress or a previous assistant's assertions.
 

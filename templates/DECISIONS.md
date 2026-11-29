@@ -1,6 +1,6 @@
 # DECISIONS.md — Strategic, Technical & Architectural Decision Intelligence
 
-<!-- AGENTIQUE AI | Specific Living Decision Register Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Living Decision Register Template | v1.0.1 -->
 <!-- Adopt in the target project. Populate only actual decisions, authorized proposals and necessary references. Example identifiers and unresolved placeholders are not decisions, grants, approvals or commands. -->
 
 ## 1. Decision register identity and purpose
@@ -84,6 +84,8 @@ An agent may decide and execute ordinary implementation choices without asking f
 Significant technical choices may also be autonomous when they remain within the established authority and scope. Record them when they materially affect future development, compatibility, architecture or risk. The size of a code change alone does not determine whether user approval is required.
 
 Obtain the actual competent authority only when a proposed decision exceeds existing delegation or an applicable control requires it. Examples include a new product objective, a material requirement change, unauthorized financial commitment, data destruction, a new mandatory external provider, altered security or permission boundaries, or a release that requires distinct approval.
+
+For the AGENTIQUE AI Bureau-led RoadMap, initial adoption and every substantive amendment require actual developer confirmation unless valid explicit Bureau delegation covers the exact operation. Record that delegation here before reliance, including actual granting authority, project and RoadMap scope, allowed amendments, restrictions, validity and revocation. Reference the record from BUREAU.md and ROADMAP.md; the Guardian checks it. Routine in-scope implementation and truthful progress updates are not substantive amendments. Do not treat a general continuation request as delegation.
 
 A historical consent, expired grant, recorded credential reference, technical feasibility finding or prior review does not authorize a new operation. Verify current scopes, conditions and expiry where consequential. Do not request repeated consent where valid applicable authorization is already established; never remove mandatory consent checks to increase autonomy.
 
