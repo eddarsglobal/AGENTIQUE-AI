@@ -1,6 +1,6 @@
 # PROJECT.md — Project Identity, Objectives, Requirements & Development Standards
 
-<!-- AGENTIQUE AI | Specific Project Definition Template | v1.1.0 -->
+<!-- AGENTIQUE AI | Specific Project Definition Template | v1.2.0 -->
 <!-- Adopt this template in the target project root. Populate applicable project facts from authorized decisions and verified sources. This unconfigured template is not evidence of any real project's implementation or qualification. -->
 
 ## 1. Project identity
@@ -368,5 +368,219 @@ After authorized integration, verify affected functionality, design quality, acc
 Update PROJECT.md only for approved durable requirement changes. Record the adopted improvements, rationale and actual verification in existing project records; synchronize eligible completed, tested and appropriately qualified changes locally and remotely according to Section 11. Reuse research while it remains current and applicable; refresh affected findings at meaningful development milestones, after material market changes become relevant, or upon authorized request. Do not repeat the full market study for every minor task or create an unrequested background monitoring service.
 
 If actual project reports, competitive sources, inspection tools, authorized integration capabilities or qualification evidence are unavailable, report the precise limitation and complete the feasible portion. Research completed does not imply implementation completed; implementation completed does not imply competitive advantage demonstrated. This requirement is satisfied by useful, lawful, evidence-grounded research and actual integration of relevant authorized improvements, not by merely producing a market report.
+
+## 15. Sovereign architecture and zero vendor lock-in
+
+Preserve EddarsGlobal's technological independence as a default architectural objective. Prefer suitable native, local and open-source capabilities when they meet the actual project's requirements. Avoid unnecessary mandatory external accounts, proprietary cloud dependencies, telemetry, subscriptions and provider-specific coupling.
+
+- Define the project's actual execution and data policy: local-only, offline-capable, connected, hybrid or remote-service-dependent, according to its approved mission. A connected product must not be forced offline when connectivity is essential to its purpose. An offline-only project must not silently become hybrid.
+- Where an AI project explicitly requires local open-source models and runtimes, enforce that restriction across inference, speech processing, embeddings, fallback and supporting services as applicable. Verify licenses, model provenance, compatibility and actual execution boundaries. Never silently fall back to a remote model.
+- Keep user-owned data under the approved user's control. Where applicable, provide portable documented data formats, export and recovery mechanisms using the approved data architecture. Do not introduce a database, persistent storage or synchronization service where unnecessary.
+- Isolate necessary third-party integrations behind stable, minimal contracts where this materially improves substitutability. Do not introduce an elaborate plugin framework or multiple providers when a simple interface or an explicitly approved single-provider architecture is sufficient.
+- For offline-capable products, identify which functions are guaranteed offline, what happens to network-dependent features, and whether installation or optional resource acquisition requires connectivity. Verify required offline behavior using an actual appropriate execution environment; distinguish an offline runtime from an offline installation.
+- Do not use competitive research to justify violating sovereignty, license, provider, network or user-data requirements. Exceptions must be traceable to explicit project decisions or applicable higher-priority requirements.
+
+Record the selected policy, permitted providers, execution and data boundaries, required portability and verification criteria in the existing project requirements and architecture references. No external dependency becomes authorized merely because it is technically available.
+
+## 16. Native capability and technical feasibility first
+
+Before substantial implementation of a capability that depends on an operating system, physical device, protocol, external provider or restricted API, establish a proportionate feasibility baseline. Use AI_RESEARCH.md for current authoritative specifications and AI_REASONING.md for feasibility decisions. Prefer a small decisive qualification of the actual dependency over a large implementation built on unsupported assumptions.
+
+1. Identify the capability, target hardware and architecture, operating-system version, API or protocol, permission requirements, runtime and expected observable behavior.
+2. Verify relevant official documentation, available native capabilities, restrictions and actual access. Distinguish documented existence from availability on the exact target device, authorized access and real execution.
+3. Reuse valid prior evidence. Where permitted and necessary, execute the smallest meaningful native or live check that discriminates between feasible and unsupported approaches. Do not activate a microphone, camera, physical emitter, external device, paid resource or sensitive service without applicable authorization.
+4. Record the exact tested configuration, observed behavior and evidence. Classify untested or inaccessible conditions accurately. A successful build, host codec test, simulated radio, mock API, synthetic sample or static review does not prove physical operation, external interoperability or native API access.
+5. If a dependency is unavailable or insufficiently established, identify the narrow blocking condition and investigate feasible alternatives within the approved mission. Do not substitute another transport, provider, hardware accessory or operating mode that contradicts the project's requirements.
+6. Proceed with independent useful work where appropriate without manufacturing a false success. Do not require full native qualification before unrelated work that has no dependency on the unresolved capability.
+
+For physical, scientific and experimental systems, establish actual safety boundaries, permitted operating ranges and relevant measurement methods before any authorized physical test. Do not imply therapeutic efficacy, scientific validation or regulatory approval from software or bench results. Apply Section 26 to claims of final functionality.
+
+## 17. Automatic dependency and environment intelligence
+
+Where a product requires external runtimes, models, hardware, compilers, services or dependencies, design appropriate detection and compatibility checks before requiring new installation. The application should discover relevant available capabilities automatically where supported, beneficial and permitted, rather than forcing the user to manually re-enter already available configuration.
+
+- Detect relevant OS, architecture, runtime versions, CPU/GPU capabilities, memory, device availability and installed compatible dependencies through supported mechanisms. Scope discovery to the actual product and authorized environment; do not scan unrelated private files or collect unnecessary system information.
+- Distinguish an installed resource, a discovered resource, a compatible resource, an authorized resource and an operational resource. Verify identity, version, integrity, applicable license and actual access before use. A running process or an open port alone is not proof that the intended service is healthy.
+- Prefer compatible existing resources and the project's approved dependency policy. Do not automatically reinstall, replace, downgrade or download a compatible existing component. Do not silently accept an unsupported version merely because it was detected.
+- If a required dependency is missing, identify its precise purpose, supported version or compatibility range, source, installation implications and any required permission or financial authorization. Use existing approved installers and native configuration where applicable.
+- Provide useful setup, missing-dependency and compatibility states where they are relevant to the product. Do not report readiness until the actual required checks pass. Respect explicit user selection and avoid replacing it through automatic detection.
+- Avoid global environment changes, new background services and unnecessary dependency-management frameworks. Detect only what the product actually requires and use bounded discovery with appropriate failure handling.
+
+Specify which resources are auto-detected, which remain explicitly configured by the user, and how missing or incompatible resources are handled. Automatic discovery does not grant permission to use, modify, install or activate a resource.
+
+## 18. Installation, updates, migration and user data preservation
+
+For installable products, define the installation and update contract from the beginning. A supported update must preserve user-owned data and previously working required behavior unless the user has explicitly authorized a specific destructive change. Treat fresh installation, in-place update, migration, downgrade, rollback and uninstallation as distinct operations with distinct consequences.
+
+Identify applicable persistent assets: settings, preferences, accounts, identities, contacts, history, user files, databases, connections, credentials and authorization references, installed models and other project-specific resources. Preserve their actual ownership and confidentiality. Do not create new persistent data or backup systems solely to satisfy this section.
+
+- Maintain stable product identity, package or bundle identifiers, data locations and signing continuity where required by the platform. Verify continuity before replacing an existing installation.
+- Use versioned, compatible migrations when data schema or configuration changes require them. Make migrations recoverable and repeat-safe where practicable. Never silently reset preferences, regenerate existing identities, erase contacts or replace working credentials.
+- Before consequential migration or installation, inspect the relevant existing state and use a suitable authorized recovery mechanism or backup where necessary. Preserve sensitive information using the established protected mechanisms; do not export secret values into logs or unprotected backups.
+- Verify candidate artifacts and compatibility before applying changes. Prefer atomic or staged replacement where supported, and retain a safe recovery path to a known working state. A binary rollback must not be represented as a safe data rollback when the data format is incompatible.
+- Test applicable fresh-install and upgrade paths using representative data and relevant prior versions. Verify preservation of user data, identities, settings, integrations and required functionality after actual installation and launch. Use isolated fixtures before real user data when appropriate.
+- Distinguish removal of a UI entry, disconnection, disabling, application uninstallation and permanent data deletion. Never infer authorization for one from authorization for another. Uninstallation must respect the declared ownership and retention policy.
+- If a migration cannot be safely reversed or the installation is blocked by signing, platform access or compatibility, report the specific condition and preserve the existing working installation.
+
+A successful source change, build or package creation is not proof of successful upgrade. Record the exact version, artifact, target, migration result and verified post-install behavior where applicable.
+
+## 19. Single source of truth and unified runtime
+
+For products with multiple interfaces, processes or service integrations, define a single authoritative owner for each material configuration value, identity, permission, operational state and persistent record. Interfaces must reflect the actual authoritative state rather than maintain incompatible independent copies.
+
+- Ensure the GUI, CLI, API, MCP interface and background services, when present, operate against the same intended logical product state and compatible runtime contracts. Separate processes and isolated components remain valid where required by security, architecture or availability.
+- Define ownership, synchronization, consistency, versioning and recovery boundaries explicitly. A single source of truth is not a requirement for one process, one database or one globally shared mutable object. Preserve necessary tenant, provider, account and security isolation.
+- Use compatible shared core logic or a stable authoritative interface rather than duplicating business rules, configuration engines or service controllers across entry points.
+- Verify service identity, endpoint, version, state provenance, permissions and freshness before displaying or using operational state. Distinguish configured, starting, running, reachable, authenticated, functionally verified, degraded, stale and stopped when relevant.
+- Do not display a simulated, cached or requested state as a confirmed live state. Propagate actual failures and state changes through the interfaces with appropriate refresh and recovery.
+- Consolidate redundant settings or authorization mechanisms only when they represent the same legitimate authority and security contract. Never remove a distinct required authorization, scope, isolation boundary or consent control merely to simplify the interface.
+- Where supported, verify equivalent authorized operations through relevant entry points, configuration persistence, restart recovery and handling of stale or conflicting state. A UI success label or transport connection is not proof that the underlying operation succeeded.
+
+Document actual state ownership and interfaces in the existing architecture references. Do not create a universal runtime subsystem for a product that does not need one.
+
+## 20. Universal settings and functional user experience
+
+For projects with a UI, provide a coherent settings and information experience adapted to the product type, available capabilities and approved audience. Apply the localization, theme, accessibility and original-design requirements in Sections 4 and 8. A settings screen is required where users need to configure the application; do not add a large settings system to a simple product solely for conformity.
+
+| Area | Requirement when applicable |
+| --- | --- |
+| Language and theme | Actual selection, coherent application and appropriate persistence using existing approved mechanisms |
+| Configuration | Validated values consistent with the authoritative backend or runtime |
+| Save / Apply | Clear semantics and coherent transaction boundaries for related settings |
+| Operational status | Accurate current state, meaningful uncertainty and recovery information |
+| About | Actual product identity, installed version, attribution and appropriate legal information |
+| Diagnostics | Useful scoped information without exposing secrets or unnecessary private data |
+| Reset / Remove | Explicit affected scope, appropriate confirmation and data-preserving behavior where required |
+
+Every exposed actionable UI control must implement its promised behavior, or be clearly represented as unavailable with an accurate reason. Explicitly requested prototypes may contain placeholders if their limitations are clearly identified. Do not present a placeholder, disconnected selector, fabricated status or permanently nonfunctional action as a completed feature.
+
+Group settings that must remain consistent into coherent validated operations. Saving one setting must not unexpectedly reset another or produce incompatible runtime configuration. Distinguish pending edits, saved values, applied runtime settings and failures where relevant. Preserve valid prior values if a save fails, according to the actual consistency contract. Use safe atomic updates where appropriate.
+
+Prefer simple native or accessible interactions, direct navigation, meaningful loading and error states, and recovery paths suited to the user. Do not hide core functions behind unnecessary dialogs or duplicate controls. Verify actual interaction paths, keyboard and focus behavior, small-screen layouts where applicable, language expansion, RTL, all required themes and relevant restart persistence.
+
+## 21. Application and service lifecycle management
+
+For applications that manage services, processes, tunnels, model runtimes, device sessions or other externally visible resources, define the actual ownership model and dependency-aware lifecycle. Do not create background processes merely to satisfy this standard.
+
+| Operation | Required contract where applicable |
+| --- | --- |
+| Start | Start the intended component and required prerequisites in a safe order |
+| Stop | Stop the intended component and handle its dependent sessions according to the documented contract |
+| Restart | Recover the intended component without unintended data loss or duplicate instances |
+| Status | Establish actual identity, process state, health and relevant functional readiness |
+| Recovery | Handle interruptions, failed starts, stale records and partial operations |
+| Shutdown | Release resources owned by the application or authorized task |
+| Remove | Distinguish removing a reference from disabling, uninstalling or deleting external resources |
+| Update | Maintain compatible lifecycle, configuration and user data under Section 18 |
+
+Define which resources are application-owned, externally managed, shared or merely discovered. Do not terminate, uninstall, replace, disconnect or delete externally owned resources without actual authorization. Respect user-configured lifecycle behavior and platform restrictions.
+
+Model prerequisite and dependent relationships explicitly where needed. For a service and its dependent tunnel, for example, starting the tunnel may require the server; stopping the server may require stopping its dependent tunnel first; stopping the tunnel need not stop the server. The concrete semantics must follow the approved product contract, not an unconditional global rule.
+
+Use safe repeatable start and stop behavior, bounded readiness checks, appropriate timeouts, accurate error states and cleanup of task-owned resources. Prevent unintended duplicate instances and unsafe concurrent transitions. Preserve session and permission boundaries. A PID, open port, configured tunnel or successful transport handshake alone does not establish end-to-end functional readiness.
+
+Verify relevant lifecycle sequences, external process ownership, restart and recovery, dependency failures and the effects of removal. Keep UI, CLI and API/MCP lifecycle actions consistent with Section 19.
+
+## 22. Financial protection and resource authorization
+
+Default to no unauthorized financial commitment. A project objective, a discovered provider, an available payment method, a quoted price or successful authentication does not constitute permission to incur charges.
+
+- Define the permitted providers, approved budget, currency, billing model, spending authority and any operation-specific limits for projects that require paid resources. If financial authorization is absent, treat new expenditure as unauthorized.
+- Distinguish read-only discovery and price estimation from rental, reservation, instance creation, subscription, license purchase, account funding, automatic renewal and other cost-bearing actions. Read-only access must also be within the actual authorization and cost boundaries.
+- Use AI_RESEARCH.md to verify relevant current pricing and provider capabilities when necessary, AI_REASONING.md to compare feasible alternatives, and AI_OPTIMIZATION.md to minimize the total cost per successful qualified outcome.
+- Prefer already available compatible resources and no-cost alternatives when they satisfy the approved requirements. Account for startup, idle time, minimum billing increments, compute, memory, storage, network transfers, recurring fees and other material charges when applicable.
+- Obtain required financial authorization before committing funds or provisioning a billable service. Respect provider restrictions and explicit single-provider requirements. Do not use payment credentials, spend from an existing balance, enable automatic top-up or create financial obligations without the applicable authority.
+- When paid execution is authorized, bound the activity by the actual approved limits. Use available usage and billing evidence; release task-owned resources when authorized and no longer required. Do not assume that closing a UI, terminating a process or stopping computation ends every charge.
+- Report estimates and actual observed charges separately, including material unknowns, remaining billable resources and any blocked financial operations. Never claim zero cost or exact savings without adequate evidence.
+
+Do not introduce a payment subsystem, paid provider, recurring monitoring service or administrative outreach merely because this policy exists. Projects with no authorized expenditure may continue feasible local or otherwise authorized no-cost work.
+
+## 23. Production packaging and distribution
+
+Define the expected deliverable for each applicable project type. Source code, a compiled executable, an installable package, a deployed website, a registered service and a production-authorized release are separate deliverables and states. When packaging or distribution is within scope, produce the actual usable artifact rather than only proposed build commands.
+
+| Target | Examples of applicable deliverables |
+| --- | --- |
+| macOS | Application bundle, DMG or PKG |
+| Windows | Executable distribution or MSI installer |
+| Linux | AppImage, DEB, RPM or another supported package |
+| Android | APK or AAB, according to the intended distribution channel |
+| iOS | Appropriately signed IPA or supported authorized distribution workflow |
+| Web | Validated production build and authorized deployment artifacts |
+| MCP / services | Suitable server package, configuration, supported transport and installation instructions |
+| Library / SDK / CLI | Appropriate documented package or executable for its consumers |
+
+These formats are examples, not a requirement to produce every format or target. Choose according to the approved platform matrix, distribution channel, toolchain, signing, licensing and actual user need. Do not create a store listing, upload a package, purchase a signing credential or release to production without the applicable authorization.
+
+- Identify the source revision, product version, target architecture, build inputs, configuration and artifact integrity. Preserve relevant dependency and license notices. Use reproducible builds where practical; do not claim reproducibility without evidence.
+- Apply required platform signing, notarization or other distribution checks using legitimate credentials and authorized mechanisms. Do not bypass platform protections or infer signing authority from repository access.
+- Verify appropriate package contents, required visual assets, resources, executable identity and integration. Test installation, launch, relevant functionality, update and removal where required by the approved release contract. Apply Section 18 to existing installations and migrations.
+- Use the smallest sufficient package while maintaining required offline behavior, dependencies, accessibility, platform compatibility and functional guarantees.
+- Report actual build, signature, installation, launch, publication and release-authorization evidence separately. Cross-compilation does not prove native execution. A local package does not prove external availability.
+
+Use actual project release and governance processes. Distinguish candidate artifacts from approved production releases, and publish only authorized deliverables and evidence.
+
+## 24. Inter-project intelligence and component reuse
+
+EddarsGlobal projects constitute a reusable technical knowledge portfolio. Before creating a substantial new capability, investigate whether an equivalent or adaptable solution has already been developed in the current project or another EddarsGlobal project to which the agent has legitimate access. Apply AI_CODING.md source discovery, AI_RESEARCH.md evidence discipline, AI_REASONING.md compatibility analysis and AI_OPTIMIZATION.md net-benefit assessment.
+
+- First search the current relevant source and approved dependencies. Then, where justified, inspect existing authorized project repositories, reusable components, documented interfaces, prior technical decisions and validated evidence from related projects. Do not search unrelated private resources or assume access to every repository.
+- Identify the originating project, exact relevant revision, source path, interface, license, security contract, dependencies, supported platforms and evidence. Distinguish an existing tested implementation from a proposal, prototype or partially qualified capability.
+- Prefer safe reuse or minimal compatible adaptation over rebuilding an equivalent capability. Compare semantics, ownership, isolation, state, performance, maintenance and integration cost. Do not copy implementation solely because its name is similar.
+- Reuse appropriate source, libraries, native adapters, design patterns, algorithms, test techniques or documented knowledge according to actual permissions and license conditions. Preserve required attribution and provenance. Do not copy credentials, private user data, machine-specific configuration, signing material or unrelated proprietary content.
+- Preserve each project's independent identity, security boundaries and deployment requirements. Do not create mandatory cross-project runtime dependencies, centralized services, shared databases or global configuration merely to enable reuse. A shared package is justified only when it improves the actual projects and is authorized.
+- Validate the reused or adapted capability in the target project's own environment and contracts. Existing evidence can support reuse, but does not establish new integration behavior when conditions differ. Repeat only necessary checks.
+- If reuse creates a potential improvement to the originating project, record it as a candidate there through its authorized maintenance process. Do not modify unrelated repositories automatically or propagate a change across projects without scope and authorization.
+
+Where useful, preserve concise reusable technical references in existing project documentation or authorized repositories. Do not invent a portfolio database or administrative subsystem. If an eligible existing solution is rejected, explain the material incompatibility or trade-off rather than requiring a separate report for every ordinary code change.
+
+The objective is to combine three complementary sources of improvement: established AI methods, verified best-of-market practices under Section 14, and EddarsGlobal's existing authorized technical work.
+
+## 25. Project longevity and future-proof architecture
+
+Design for maintainable evolution rather than speculative complexity. Preserve the project's ability to adapt to changes in operating systems, dependencies, models, providers and user requirements without unnecessary reconstruction.
+
+- Define stable module boundaries, documented public interfaces, versioning rules and compatibility expectations appropriate to the product. Preserve existing required behavior and consumers unless an authorized change specifies otherwise.
+- Prefer widely supported interoperable formats, suitable native capabilities and replaceable integrations where they offer real long-term value. Avoid hard-coding unnecessary provider, machine, environment or deployment assumptions.
+- Record important architecture decisions, dependency constraints and relevant support horizons. Monitor deprecations and security changes during applicable authorized maintenance or development work; do not create an unrequested monitoring system.
+- Maintain compatible upgrade and migration paths according to Section 18. When a breaking change is necessary and authorized, identify affected users, integrations, data and versions, and provide a proportionate transition and recovery strategy.
+- Keep dependency, build and interface documentation sufficient for future maintainers and agents to reproduce and understand the relevant system. Preserve license and provenance information.
+- Evaluate significant refactoring or technology replacement against actual benefits, risks, compatibility, migration effort and resource cost. Prefer targeted evolution and reuse over a wholesale rewrite. Do not preserve a known unsafe or incompatible dependency solely for backward compatibility.
+- Distinguish actual supported versions and verified platforms from planned support. Do not promise indefinite support, universal future compatibility or zero maintenance.
+
+Review architectural longevity at relevant milestones and material technology transitions. Do not impose abstract extension points, excessive layers, unused interfaces or premature generalization. Future-proofing must remain consistent with the project's lightweight engineering standard and real objectives.
+
+## 26. Real product qualification and evidence integrity
+
+A project is not qualified merely because its source exists, tests pass in an isolated laboratory or a release artifact is prepared. Define a proportionate evidence contract for each material product claim, using existing RoadMap, RoadMapGuardian and Bureau controls where established. Apply Section 12 without replacing actual acceptance requirements with a new generic certification ceremony.
+
+| Claim | Minimum nature of supporting evidence |
+| --- | --- |
+| Implemented | Relevant source and behavior implementation at an identified revision |
+| Compiled / built | Actual successful build for the identified target and configuration |
+| Tested | Actual applicable test execution and outcomes, with scope |
+| Packaged | Actual identified artifact and appropriate integrity checks |
+| Installed / upgraded | Observed installation on the relevant target and applicable preservation checks |
+| Operational | Observed functional execution of the intended workflow in the required environment |
+| Interoperable | Actual relevant cross-interface, cross-device or external-service behavior |
+| Native / physical capability verified | Appropriate actual target hardware, API, permission and measured or observed physical behavior |
+| Offline verified | Required functions demonstrated in the specified offline conditions |
+| Qualified / certified | Actual applicable acceptance or certification decision, authority and supporting evidence |
+| Published / synchronized | Actual remote publication and applicable verified local/remote revision evidence |
+| Production authorized | Actual approval under the established production authorization policy |
+| Competitive advantage | Comparable, sufficiently reliable evidence for the specific bounded performance or quality claim |
+
+These claims are distinct and are not automatically sequential. Require only those applicable to the approved project and requested increment. Certification must not be invented where no formal certification exists, and no mandatory qualification may be bypassed by relabeling its result.
+
+- Associate evidence with the exact source revision, build or artifact identity, runtime, model version, target platform and architecture, hardware, configuration and relevant test conditions as applicable. Record integrity hashes or equivalent stable identifiers for consequential artifacts where useful.
+- Preserve original valid receipts, relevant logs, failures, limitations and evidence provenance through the project's established mechanisms. Protect private and sensitive content. Do not manufacture a new evidence storage infrastructure solely to implement this policy.
+- Distinguish observed execution from generated commands, prepared fixtures, source inspection, simulation, synthetic evidence, host-only tests, independent review and actual field or native-device tests.
+- Reuse previously verified evidence only where its scope, provenance, dependencies and conditions still support the claim. Invalidate affected claims when relevant changes occur. Do not repeat historical tests unnecessarily or treat old evidence as current without checking applicability.
+- Verify real end-to-end user or service workflows where required. For GUI, CLI, API and MCP products, confirm underlying functional outcomes, not only successful UI interaction or protocol transport. For hardware-dependent or scientific projects, verify the applicable physical or experimental result within actual authority and safety limits.
+- Where independent qualification is required, distinguish actual independent evidence and authorized reviewer decisions from the implementing agent's self-review. Do not issue a fabricated Bureau certificate, Guardian admission or external approval.
+- Record honest states such as NOT_EXECUTED, BLOCKED, FAILED, INCONCLUSIVE, PARTIALLY_VERIFIED or VERIFIED as appropriate. A missing device, authorization, tool, test condition or external dependency is a limitation, not a pass.
+- Before the final report, synchronize eligible completed and qualified changes under Section 11 and report the real repository, artifact, installed and operational states separately.
+
+When full qualification is blocked, preserve all valid completed work, deliver the feasible result and identify precisely what remains necessary. Do not create endless verification cycles: stop when the scoped acceptance conditions are adequately supported, or when a genuine remaining limitation prevents further authorized progress.
 
 This template is intended to be copied and adapted to each authorized project. The repository initialization and synchronization requirements are instructions for agents with actual local and remote capabilities, not executable Git automation. Missing tool access, required consent or unavailable evidence must be reported rather than simulated.
