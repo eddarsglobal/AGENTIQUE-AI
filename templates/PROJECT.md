@@ -1,6 +1,6 @@
 # PROJECT.md — Project Identity, Objectives, Requirements & Development Standards
 
-<!-- AGENTIQUE AI | Specific Project Definition Template | v1.2.1 -->
+<!-- AGENTIQUE AI | Specific Project Definition Template | v1.3.0 -->
 <!-- Adopt this template in the target project root. Populate applicable project facts from authorized decisions and verified sources. This unconfigured template is not evidence of any real project's implementation or qualification. -->
 
 ## 1. Project identity
@@ -42,7 +42,7 @@ Describe outcomes, not arbitrary implementation steps. Preserve the approved mis
 
 The official AGENTIQUE AI MASTER at https://github.com/eddarsglobal/AGENTIQUE-AI (repository ID 1475905692, formerly AI-SPEC) is a read-only acquisition source for consuming projects. MASTER modification and push are strictly prohibited from consuming-project work, regardless of available credentials or tools. No API, MCP, CLI, branch, release, settings, delegated-agent or indirect mutation is permitted. Only separately authorized AGENTIQUE AI maintenance may change it.
 
-Adopt a verified pinned independent instance inside this project's own canonical Git repository, preferably with five protected universal specification copies in `.agentique-ai/` and locally adapted project records. Record the adopted revision, file identities, actual paths and authority in AGENTS.md and applicable existing decisions. Preserve existing project governance and historical evidence instead of overwriting them with templates. Develop this project's specific files under its own authority, without reverse synchronization or permanent upstream dependence. Review and authorize future adoption updates explicitly; do not silently replace specifications or local project knowledge. Verify actual Git write destination is this project, not MASTER or its aliases. Propose universal improvements to the developer for separate maintenance without transmitting private project content to MASTER.
+Adopt a verified pinned independent instance inside this project's own canonical Git repository, preferably with five protected universal specification copies in `.agentique-ai/` and locally adapted project records. Record the adopted revision, file identities, actual paths and authority in AGENTS.md and applicable existing decisions. Preserve existing project governance and historical evidence instead of overwriting them with templates. Develop this project's specific files under its own authority, without reverse synchronization or permanent upstream dependence. Apply the mandatory official UPDATE.md entry protocol in AGENTS.md. Verified compatible updates may be adopted under explicit standing authority; preserve all project-specific knowledge, actual permissions and stronger controls. Never silently replace personalized records with templates. Verify actual Git write destination is this project, not MASTER or its aliases. Propose universal improvements to the developer for separate maintenance without transmitting private project content to MASTER.
 
 
 At the very beginning of each new project, establish both its remote GitHub repository and its local Git repository as part of project initialization, before substantive implementation. This standing project standard applies within actual permissions and the authorized project scope; it does not grant unavailable access or authorize disclosure of private content.
@@ -255,6 +255,18 @@ Minimum synchronization evidence for a completed development report, when releva
 | Synchronization | SYNCED / LOCAL_ONLY / REMOTE_ONLY / DIVERGED / BLOCKED / NOT_APPLICABLE |
 
 A status label is a description of observed facts, not a replacement for evidence. SYNCED does not imply deployment, installation, release approval or production authorization.
+
+### 11.1 Prevent branch drift, integration debt and release drift
+
+Apply AI_SPEC rules SPEC-246 through SPEC-255. Use the actual authorized integration branch (normally main for a new repository), not a newly invented parallel baseline. Before creating a branch, inspect relevant local and remote branches, open pull requests, worktrees, ancestry, unique commits and existing work; reuse a suitable branch. Create a distinct branch only for a justified scoped purpose. Keep its purpose, integration target, progress and remaining review or qualification discoverable in existing records.
+
+At each eligible development increment, integrate the qualified scoped changes into the authorized integration branch through the existing safe review workflow. Do not postpone all integrations until the project's end, accumulate indefinite candidate commits or carry unrelated backlog into a small fix. At entry and meaningful integration boundaries, identify divergent branches, stale candidates and pending pull requests; prioritize resolving the real integration blockers. Preserve applicable tests, required approvals, security, independent qualification and historical evidence. If qualification fails, isolate its cause and reconcile the affected candidate instead of forcing a merge or weakening acceptance criteria.
+
+After verified integration, resolve or close redundant pull requests and retire obsolete branches only where actual authority permits and unique work, required history and evidence are demonstrably preserved. Keep justified maintenance, release or research branches. Do not delete unmerged or unverified work, rewrite shared history, force-push or remove a branch merely to obtain a clean display.
+
+### 11.2 Source, release and executing runtime identity
+
+Keep the local working tree and revision, remote candidate and integration revisions, built artifact identity, installed version and executing process identity distinguishable. Use existing project evidence and version conventions. A synchronized candidate is not an integrated main; an integrated source fix is not an installed fix. Where the requested outcome is a functional runtime correction, complete the authorized release/install/restart path and verify the actual executing version and affected behavior. If deployment is not authorized, not requested or technically blocked, report the exact remaining stage and preserve the usable runtime. Do not invent a build or deployment for a source-only task.
 
 ## 12. Acceptance criteria and verification
 
