@@ -1,6 +1,6 @@
 # BUREAU.md — Adaptive Multidisciplinary Expertise & Project Development Governance
 
-<!-- AGENTIQUE AI | Specific Generative Bureau Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Generative Bureau Template | v1.1.0 -->
 <!-- Initialize during the first substantive project discussion, after sufficient project definition and before constructing the initial RoadMap. The specialist roster starts empty. This template appoints no actual person, agent, reviewer or authority. -->
 
 ## 1. Bureau identity, mission and authority
@@ -241,6 +241,8 @@ Verify validity, scope, restrictions and revocation before relying on an existin
 A valid grant avoids redundant requests for the same authorized class of change. The Bureau may act only within that grant and must record actual changes and rationale. The developer may modify or revoke delegation at any time through the actual authority mechanism.
 
 No delegation can waive mandatory platform, legal, security, privacy, safety or actual permission boundaries. RoadMap amendment authority does not automatically grant financial, credential, hardware activation, data deletion, release or production authority.
+
+Where a specialist is an actual separately invoked agent or tool, apply AI_SPEC SPEC-260: convey the authorized scoped objective, applicable constraints, data-access boundaries, resource limits and stop conditions; propagate revocation and stop requests via real controls, and verify or disclose the resulting execution state. An analytical role simulated by the implementing model is not a separate execution delegate. No delegated specialist may gain authority beyond the actual grant or bypass independent qualification requirements.
 
 ## 13. RoadMap amendment proposal and application protocol
 

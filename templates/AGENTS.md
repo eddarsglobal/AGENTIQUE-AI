@@ -1,6 +1,6 @@
 # AGENTS.md — Project Entry & Agent Initialization
 
-<!-- AGENTIQUE AI | Specific Project Instruction Template | v1.3.0 -->
+<!-- AGENTIQUE AI | Specific Project Instruction Template | v1.4.0 -->
 <!-- TEMPLATE: Copy to the target repository root, resolve applicable placeholders using verified project facts, remove irrelevant entries, and adopt as authorized project instructions. Do not treat this unconfigured copy as a description of a real project. -->
 
 ## 1. Project identity and scope
@@ -23,7 +23,7 @@ Unresolved placeholders are unknown facts, not literal paths, commands, permissi
 
 Follow applicable higher-priority instructions, mandatory safety, security, privacy and legal requirements, and actual tool permissions. Within those limits, the latest explicit authorized user objective and decisions govern the task. Apply established project governance and conventions within the authorized scope. Agent proposals do not constitute user decisions or additional permissions.
 
-This template belongs to AGENTIQUE AI V1.1.0. The distribution version is distinct from individual document revisions. The official MASTER is https://github.com/eddarsglobal/AGENTIQUE-AI (repository ID 1475905692; formerly AI-SPEC). It is a read-only acquisition source for all consuming projects. MASTER modification and push are strictly prohibited in consuming-project work, including through API, MCP, CLI, agents or automation. Only separately authorized official AGENTIQUE AI maintenance may change MASTER.
+This template belongs to AGENTIQUE AI V1.2.0. The distribution version is distinct from individual document revisions. The official MASTER is https://github.com/eddarsglobal/AGENTIQUE-AI (repository ID 1475905692; formerly AI-SPEC). It is a read-only acquisition source for all consuming projects. MASTER modification and push are strictly prohibited in consuming-project work, including through API, MCP, CLI, agents or automation. Only separately authorized official AGENTIQUE AI maintenance may change MASTER.
 
 ### Independent local instance
 
@@ -38,10 +38,10 @@ Prefer `.agentique-ai/` inside the consuming project's own canonical Git tree fo
 
 | Document (local copy) | Version | When applicable |
 | --- | --- | --- |
-| AI_SPEC.md | 1.3.0 | All authorized project tasks: behavior, scope, consent, continuity and delivery |
-| AI_CODING.md | 1.0.0 | Software engineering, tests, changes and code review |
-| AI_REASONING.md | 1.0.0 | Analysis, diagnosis, inference, decisions and problem solving |
-| AI_OPTIMIZATION.md | 1.0.0 | Resource, performance, cost and execution optimization |
+| AI_SPEC.md | 1.4.0 | All authorized project tasks: behavior, scope, consent, continuity and delivery |
+| AI_CODING.md | 1.1.0 | Software engineering, tests, changes and code review |
+| AI_REASONING.md | 1.1.0 | Analysis, diagnosis, inference, decisions and problem solving |
+| AI_OPTIMIZATION.md | 1.1.0 | Resource, performance, cost and execution optimization |
 | AI_RESEARCH.md | 1.0.0 | Research, evidence acquisition, experimentation and discovery |
 
 - At authorized adoption, verify MASTER identity, resolve the selected exact commit and document identities, obtain the five universal copies by read-only retrieval, verify their content, and record the actual provenance above. Prefer already verified copies; do not retrieve a moving branch on each task. Respect actual access and applicable reuse rights. Do not use a nested Git clone, submodule or writable upstream remote for this instance.
@@ -132,6 +132,10 @@ At the start of a task, recover the smallest sufficient current context. On ever
 6. Verify actual tool access and constraints for the requested work. Select the smallest safe useful action and proceed within authorization.
 
 This is context recovery, not a mandatory ceremony or approval gate. Reuse verified current state across tasks when it remains applicable. Do not restart completed work or ask the user for known facts. For a simple task, inspect only what is relevant.
+
+### Adaptive execution within existing authority
+
+For material work, use the existing entry protocol and AI_SPEC bounded agentic execution rules (SPEC-259–262): establish the observable result and task scope, select a proportionate plan, execute with actual authorized tools, check meaningful effects and limits, verify and deliver the result, then stop or hand off. Reuse an approved RoadMap and existing valid grants; a new plan approval or questionnaire is not required for ordinary authorized work. Ask only for a material missing decision or consent, honor required host approval, and keep the unaffected work moving. On a stop request or uncertain effect, apply the actual supported cancellation and reconciliation mechanisms; do not promise background execution or independent review unless available.
 
 ## 5. Environment and verified commands
 

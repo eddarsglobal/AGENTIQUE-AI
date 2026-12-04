@@ -1,6 +1,6 @@
 # CONTEXT.md — Operational Memory & Cross-Session Continuity Intelligence
 
-<!-- AGENTIQUE AI | Specific Living Operational Memory Template | v1.0.1 -->
+<!-- AGENTIQUE AI | Specific Living Operational Memory Template | v1.1.0 -->
 <!-- Adopt this template in the target project. Populate only authorized, relevant and verifiable project information. Keep the operational snapshot compact. Unresolved placeholders are not facts, instructions, permissions or executable commands. -->
 
 ## 1. Operational memory identity and authority
@@ -206,6 +206,8 @@ Explicitly distinguish prepared scripts, generated packages, proposed patches, p
 Do not treat a pending operation as an automated reminder, active background job or standing authorization. When an operation was actually delegated or scheduled through an authorized tool, record its real identifier and observed state only if relevant.
 
 Close or supersede completed, canceled or obsolete tasks after verifying the relevant outcome. Do not create parallel task registries when an existing RoadMap or issue tracker already owns that information.
+
+For a consequential in-flight operation or interrupted task, extend the existing pending-operation entry only as needed with the real operation/job ID, exact target and revision, authority and applicable limits, last verified checkpoint, possible side effects, observed outcome and next safe action. On recovery reconcile unknown outcomes against the authoritative system before retrying or compensating (AI_SPEC SPEC-262); do not infer failure from a lost reply. Resume only under current authority, honoring stop or revocation and preserving verified completed work. Store no secrets or private reasoning; do not invent persistent execution.
 
 ## 13. Blockers and unresolved problems
 

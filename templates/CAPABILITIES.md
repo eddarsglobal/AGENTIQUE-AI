@@ -1,6 +1,6 @@
 # CAPABILITIES.md — Project Capabilities & Functional Intelligence
 
-<!-- AGENTIQUE AI | Specific Living Capability Registry Template | v1.0.0 -->
+<!-- AGENTIQUE AI | Specific Living Capability Registry Template | v1.1.0 -->
 <!-- Adopt in the target project. Replace applicable placeholders with actual authorized project facts and evidence. Remove irrelevant examples. This unconfigured template establishes no capability, permission or verification. -->
 
 ## 1. Capability identity and authority
@@ -138,6 +138,8 @@ Distinguish a declared tool, reachable service, authenticated session, authorize
 Verify relevant tool availability, supported action, workspace scope, consent, session identity and authority before consequential execution. Prefer actual available authorized automation over avoidable manual user work, but do not bypass controls or invent a tool.
 
 Keep installed runtimes, hardware details, paths and resource inventories in ENVIRONMENT.md or existing authoritative records. Store only the capability and the minimal reference needed to use it safely. Do not record secrets, reusable credentials or private session tokens. Historical grants must not be treated as current grants.
+
+For each consequential agent operation, extend the existing Section 8 entry when material with actual target and operation granularity, read versus mutation, relevant consent requirements, permitted data destinations, observable result/receipt and supported cancellation, idempotency or revocation semantics. Use UNKNOWN for unverified properties. Refresh volatile facts after material session, provider, permission or tool changes; do not call a mutating operation merely to discover its availability.
 
 ## 9. Capability discovery
 

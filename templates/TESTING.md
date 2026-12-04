@@ -1,6 +1,6 @@
 # TESTING.md — Intelligent Testing, Validation & Regression Strategy
 
-<!-- AGENTIQUE AI | Specific Living Testing Strategy Template | v1.0.1 -->
+<!-- AGENTIQUE AI | Specific Living Testing Strategy Template | v1.1.0 -->
 <!-- Adopt in the target project. Resolve applicable placeholders using actual requirements, source, tests, environments and authorized evidence. Unconfigured entries are not tests, successful results or permissions. -->
 
 ## 1. Testing identity and authority
@@ -387,6 +387,8 @@ Do not weaken required thresholds, security checks or test oracles merely to obt
 Preserve meaningful failure and skip evidence. Distinguish test counts, assertion counts, executed coverage, reused evidence and unexecuted required checks. Avoid double counting overlapping suites. A zero-exit command is not proof that tests were discovered or that all required assertions executed.
 
 Where a harness supports machine-readable results, use existing reliable output rather than inventing counts. For integrity-critical evidence, use appropriate stable identifiers or hashes; hashes establish identity, not truth of unsupported claims. Protect sensitive logs and respect repository visibility.
+
+For requested file or artifact delivery, select a proportionate acceptance check of the actual delivered version: reopen or consume the artifact, compare the material requirements and independently verify derived figures or source-dependent claims where applicable. Use existing tests and evidence; distinguish output integrity from real functional behavior. For software that actually implements agentic execution controls, cover the relevant trust-boundary denial, binding-limit handling, stop/revocation propagation and uncertain-outcome retry semantics using authorized isolated tests. Do not impose those product tests on projects that do not implement such functionality; no fixed checklist or mandatory extra test suite.
 
 ## 23. Guardian, Bureau and actual qualification
 

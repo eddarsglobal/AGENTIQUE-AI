@@ -1,6 +1,6 @@
 # ENVIRONMENT.md — Development Environment, Resource & Storage Lifecycle Intelligence
 
-<!-- AGENTIQUE AI | Specific Living Development Environment Template | v1.0.1 -->
+<!-- AGENTIQUE AI | Specific Living Development Environment Template | v1.1.0 -->
 <!-- Adopt in the target project. Resolve applicable placeholders through actual authorized inspection and developer instructions. Unresolved fields are unknown, not permissions, paths to execute, or evidence. -->
 
 ## 1. Environment identity and authority
@@ -120,6 +120,8 @@ Distinguish device presence, permission, API availability, native access and dem
 Do not expose private credentials, sensitive endpoints or personal information in shared documentation. Do not probe unauthorized systems, bypass permissions, stop unrelated processes or alter system networking to inspect the environment.
 
 Honor offline and connectivity restrictions. A previously established session or connection does not prove present availability.
+
+For material agent execution, reference actual task-owned resource reservations, applicable quotas, binding limits and available accounting or cancellation mechanisms in the existing environment records. Distinguish tool capability from enforced credential/target scope, and requested limit from technically enforced limit. Use existing scoped credentials and supported expiration/revocation where appropriate; do not revoke shared credentials, stop unrelated services, invent access or claim a Markdown limit is enforced. Keep only non-sensitive references and reconcile actual resource state after interruption.
 
 ## 9. Intelligent storage management
 

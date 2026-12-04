@@ -1,6 +1,6 @@
 # STATE.md — Verified Project State & Operational Status Intelligence
 
-<!-- AGENTIQUE AI | Specific Living Project State Template | v1.0.1 -->
+<!-- AGENTIQUE AI | Specific Living Project State Template | v1.1.0 -->
 <!-- Adopt in the target project. Populate from actual authorized observations and authoritative records. Unresolved placeholders are unknown, not successful checks, instructions or permissions. -->
 
 ## 1. State identity and scope
@@ -313,6 +313,8 @@ Freshness depends on the type of fact. Source facts may remain valid while the r
 When source, dependency, configuration, target, artifact, authority, test conditions or requirements change, identify affected claims and their dependency relationships. Mark only affected evidence stale, contradicted or superseded; retain unaffected valid results. Preserve historical results as historical facts, even if they no longer establish the present state.
 
 Revalidate only what is needed for the current authorized task or mandatory acceptance. A missing current observation is UNKNOWN or STALE, not a new failure or pass. Do not repeat the entire test suite or trigger a build merely to refresh an unrelated status.
+
+For material autonomous operations, index the existing CONTEXT pending-operation record and actual receipts rather than duplicating task state. Distinguish planned, running, cancellation requested, confirmed stopped, completed, failed and outcome unknown; report observed consumption versus estimate and authority/limit status where applicable. A stop request or missing response is not proof of cessation. On unknown consequential effects apply SPEC-262 before retrying; retain the evidence reference and do not claim a live monitor or automatic cancellation.
 
 ## 20. Blockers, discrepancies and reconciliation
 
