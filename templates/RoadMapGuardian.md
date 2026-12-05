@@ -1,6 +1,6 @@
 # RoadMapGuardian.md — Universal Project Conformity, Integrity & Development Governance
 
-<!-- AGENTIQUE AI | Specific Generative RoadMapGuardian Template | v1.0.1 -->
+<!-- AGENTIQUE AI | Specific Generative RoadMapGuardian Template | v1.1.0 -->
 <!-- Adopt after the project, Bureau and RoadMap have been sufficiently defined. The project-specific control registry starts empty. No control, verdict, reviewer, permission, certification or executable enforcement is established merely by this template. -->
 
 ## 1. Guardian identity and authority
@@ -254,6 +254,8 @@ The Bureau contributes expertise, recommendations and actual delegated review. T
 Distinguish an AI specialist perspective, a separately invoked AI agent, a real human specialist, a delegated internal review and actual independent professional or regulatory certification.
 
 A single model applying multiple perspectives is not automatically an independent Bureau or Guardian. A role title, fictional meeting, generated vote or text signature cannot substitute for required real participation.
+
+Apply SPEC-263–266 through existing relevant conformity and transition controls. Verify the actual adopted instruction revision and evidence of retrieval or host discovery, observed application against the relevant task and the scope of any behavioral qualification. Keep documentary adoption, observed activation, application, independent review and technical enforcement separate. A missing or contradicted necessary evidence condition is NOT_VERIFIED or BLOCKED for the affected required claim or transition; do not infer global failure or block unrelated safe work. A self-assessment can support scoped observations but is not independent certification. Verify Bureau execution against actual participation/invocation and returned evidence; distinguish unavailable separate execution from AI domain perspectives. Where material strategic findings are available, verify that they were considered before the affected decision and any approved RoadMap amendment followed its actual authority. Do not create a new Guardian engine or additional universal approval stage.
 
 Verify that a qualification concerns the correct project, version, target, methods, requirements and actual review authority. A limited lab result or platform-specific PASS cannot be extended to a different subject without evidence.
 

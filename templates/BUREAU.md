@@ -1,6 +1,6 @@
 # BUREAU.md — Adaptive Multidisciplinary Expertise & Project Development Governance
 
-<!-- AGENTIQUE AI | Specific Generative Bureau Template | v1.1.0 -->
+<!-- AGENTIQUE AI | Specific Generative Bureau Template | v1.2.0 -->
 <!-- Initialize during the first substantive project discussion, after sufficient project definition and before constructing the initial RoadMap. The specialist roster starts empty. This template appoints no actual person, agent, reviewer or authority. -->
 
 ## 1. Bureau identity, mission and authority
@@ -145,6 +145,8 @@ A single model applying several domain perspectives does not constitute several 
 
 A separately invoked agent is not necessarily independent; evaluate actual shared assumptions, evidence and review arrangements. Use external authorities or licensed professionals only when their involvement is real and authorized.
 
+Apply SPEC-265. An actual Bureau execution claim must be backed by the actual authorized execution mechanism or participant, invocation or participation reference, assigned subject/revision and returned contribution or review evidence. An implementing Chat using multiple named perspectives remains AI_DOMAIN_PERSPECTIVE, not an autonomous Bureau, separate specialist meeting or independent certification. If no separate Bureau execution occurred, report it as NOT_EXECUTED for that claimed activity and identify any actual single-agent analysis separately. Do not mark an unavailable mandatory separate review as satisfied.
+
 No administrative outreach, appointments, payments, external disclosure or contact with specialists may be inferred from role selection. Such actions require actual applicable authorization and available mechanisms.
 
 ## 8. Specialist responsibilities and contribution method
@@ -282,6 +284,8 @@ Use the smallest sufficient set of perspectives for the task. A documentation co
 Maintain continuity through CONTEXT.md and relevant records. Do not repeat already validated research or tests without a justified reason. Reuse compatible capabilities and resources under CAPABILITIES.md and ENVIRONMENT.md.
 
 The Bureau can assist from initialization to authorized production, but it cannot perform background work simply because it is recorded in a file. Use actual available tools and agents; report unavailable execution mechanisms and material limitations honestly.
+
+When the implementing agent identifies material stagnation, repeated low-value experiments, unresolved integration debt or a credible superior direction under SPEC-266, proactively seek the relevant available specialist assistance before the affected consequential continuation. Assess the evidence and propose a concrete corrective path; record actual contributions and limits. If no separate invocation is available, perform honestly labelled single-agent analysis where appropriate and retain any required separate review as unresolved. Do not manufacture a meeting, add new roles automatically or amend the RoadMap without actual authority.
 
 ## 15. Bureau review, Guardian and qualification integrity
 

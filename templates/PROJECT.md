@@ -1,6 +1,6 @@
 # PROJECT.md — Project Identity, Objectives, Requirements & Development Standards
 
-<!-- AGENTIQUE AI | Specific Project Definition Template | v1.3.0 -->
+<!-- AGENTIQUE AI | Specific Project Definition Template | v1.4.0 -->
 <!-- Adopt this template in the target project root. Populate applicable project facts from authorized decisions and verified sources. This unconfigured template is not evidence of any real project's implementation or qualification. -->
 
 ## 1. Project identity
@@ -35,6 +35,8 @@ Apply AI_SPEC.md for behavior, scope and authority; AI_CODING.md for implementat
 - Existing contractual, technical, scientific or business constraints: `{{FIXED_CONSTRAINTS}}`.
 
 Describe outcomes, not arbitrary implementation steps. Preserve the approved mission and non-goals. Do not introduce features, infrastructure, additional providers or dependencies merely because they appear in this template. Where a default below applies, implement it unless an explicit authorized project decision or applicable higher-priority constraint specifies otherwise. Record genuine exceptions and their impact; do not reinterpret implementation difficulty as an authorized exception.
+
+At material development and research continuation decisions, apply SPEC-266 and REASON-089. Compare demonstrated progress toward the approved mission, the next increment's expected contribution, outstanding integration into the target architecture, unresolved scientific or technical uncertainty, repeated work and feasible alternatives. Distinguish a useful negative finding or necessary enabling work from low-value repetition. Surface a material finding before the affected decision, not only in a requested status report. Reuse existing project evidence, capability and architecture records; do not impose an arbitrary progress score or new report. Correct within authorized implementation scope or propose a strategic change through the existing Bureau and RoadMap authority. Preserve the approved mission, existing decisions and valid work.
 
 ## 3. Repository initialization — EddarsGlobal standard
 

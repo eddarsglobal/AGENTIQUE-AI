@@ -1,6 +1,6 @@
 # CONTEXT.md — Operational Memory & Cross-Session Continuity Intelligence
 
-<!-- AGENTIQUE AI | Specific Living Operational Memory Template | v1.1.0 -->
+<!-- AGENTIQUE AI | Specific Living Operational Memory Template | v1.2.0 -->
 <!-- Adopt this template in the target project. Populate only authorized, relevant and verifiable project information. Keep the operational snapshot compact. Unresolved placeholders are not facts, instructions, permissions or executable commands. -->
 
 ## 1. Operational memory identity and authority
@@ -299,6 +299,8 @@ At the beginning of a new chat concerning an existing project:
 For a chat ending, becoming difficult to continue, or explicitly handed off, preserve the latest actionable checkpoint while tools and authority remain available. Do not wait for an assumed final message or guarantee that a host will provide warning before truncation. Routine consolidation protects against abrupt session loss.
 
 A compact handoff should identify project, repository/branch, verified baseline, latest task and result, current constraints, unresolved blockers, pending operations and immediate next action, with essential evidence locators. Include actual access limitations and distinguish what was done from what remains.
+
+For AGENTIQUE AI continuity, reference the adopted revision, actual entry/discovery or retrieval evidence and scoped application findings or limitations under SPEC-263–264. An incoming agent must establish its own active instructions; a predecessor's adoption or qualification does not prove a new session loaded them. Preserve material unresolved strategic findings, reusable but not yet integrated results and the next decision they affect. Do not copy entire specifications, record private reasoning or treat past specialist role descriptions as executed Bureau contributions.
 
 If the user opens a new chat without repository access, provide or use an authorized portable handoff if available. Never claim cross-chat access to unavailable conversations. No host's memory, context window or automatic file-loading behavior is assumed. Explicit latest user intent governs whether to continue, revise or abandon a pending task.
 

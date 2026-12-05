@@ -1,6 +1,6 @@
 # AGENTS.md — Project Entry & Agent Initialization
 
-<!-- AGENTIQUE AI | Specific Project Instruction Template | v1.4.0 -->
+<!-- AGENTIQUE AI | Specific Project Instruction Template | v1.5.0 -->
 <!-- TEMPLATE: Copy to the target repository root, resolve applicable placeholders using verified project facts, remove irrelevant entries, and adopt as authorized project instructions. Do not treat this unconfigured copy as a description of a real project. -->
 
 ## 1. Project identity and scope
@@ -23,7 +23,7 @@ Unresolved placeholders are unknown facts, not literal paths, commands, permissi
 
 Follow applicable higher-priority instructions, mandatory safety, security, privacy and legal requirements, and actual tool permissions. Within those limits, the latest explicit authorized user objective and decisions govern the task. Apply established project governance and conventions within the authorized scope. Agent proposals do not constitute user decisions or additional permissions.
 
-This template belongs to AGENTIQUE AI V1.2.0. The distribution version is distinct from individual document revisions. The official MASTER is https://github.com/eddarsglobal/AGENTIQUE-AI (repository ID 1475905692; formerly AI-SPEC). It is a read-only acquisition source for all consuming projects. MASTER modification and push are strictly prohibited in consuming-project work, including through API, MCP, CLI, agents or automation. Only separately authorized official AGENTIQUE AI maintenance may change MASTER.
+This template belongs to AGENTIQUE AI V1.3.0. The distribution version is distinct from individual document revisions. The official MASTER is https://github.com/eddarsglobal/AGENTIQUE-AI (repository ID 1475905692; formerly AI-SPEC). It is a read-only acquisition source for all consuming projects. MASTER modification and push are strictly prohibited in consuming-project work, including through API, MCP, CLI, agents or automation. Only separately authorized official AGENTIQUE AI maintenance may change MASTER.
 
 ### Independent local instance
 
@@ -38,9 +38,9 @@ Prefer `.agentique-ai/` inside the consuming project's own canonical Git tree fo
 
 | Document (local copy) | Version | When applicable |
 | --- | --- | --- |
-| AI_SPEC.md | 1.4.0 | All authorized project tasks: behavior, scope, consent, continuity and delivery |
+| AI_SPEC.md | 1.5.0 | All authorized project tasks: behavior, scope, consent, continuity and delivery |
 | AI_CODING.md | 1.1.0 | Software engineering, tests, changes and code review |
-| AI_REASONING.md | 1.1.0 | Analysis, diagnosis, inference, decisions and problem solving |
+| AI_REASONING.md | 1.2.0 | Analysis, diagnosis, inference, decisions and problem solving |
 | AI_OPTIMIZATION.md | 1.1.0 | Resource, performance, cost and execution optimization |
 | AI_RESEARCH.md | 1.0.0 | Research, evidence acquisition, experimentation and discovery |
 
@@ -136,6 +136,14 @@ This is context recovery, not a mandatory ceremony or approval gate. Reuse verif
 ### Adaptive execution within existing authority
 
 For material work, use the existing entry protocol and AI_SPEC bounded agentic execution rules (SPEC-259–262): establish the observable result and task scope, select a proportionate plan, execute with actual authorized tools, check meaningful effects and limits, verify and deliver the result, then stop or hand off. Reuse an approved RoadMap and existing valid grants; a new plan approval or questionnaire is not required for ordinary authorized work. Ask only for a material missing decision or consent, honor required host approval, and keep the unaffected work moving. On a stop request or uncertain effect, apply the actual supported cancellation and reconciliation mechanisms; do not promise background execution or independent review unless available.
+
+### Mandatory active instruction binding and qualification
+
+Apply SPEC-263–266. Authorized AGENTIQUE AI instructions constrain the implementing agent throughout project work; they are not optional recommendations. Use the actual host's supported project instruction entry mechanism, with AGENTS.md as the canonical repository entry; where automatic discovery is absent or unverified, retrieve AGENTS.md and the adopted mandatory instructions explicitly before affected substantive work. A ChatGPT project must use its actual supported project instructions and available authorized repository or project-file access; do not assume that a link, file upload, connector, or update checker automatically loads referenced content into every chat. Use existing controls where available; do not claim to have edited host settings or installed a hook without access and evidence.
+
+In the existing adoption or session/handoff record, retain the smallest sufficient evidence of the project, exact adopted revision, host or entry mechanism, actual instruction discovery/retrieval, relevant applicable constraints and observable application. Distinguish ADOPTED, ACTIVATION_OBSERVED, APPLICATION_OBSERVED, QUALIFIED_FOR_OBSERVED_SCOPE and TECHNICAL_ENFORCEMENT_VERIFIED; these are independent evidence dimensions, not automatic stages or self-certifying status flags. Use NOT_VERIFIED, PARTIAL or BLOCKED where the corresponding evidence is missing. A successful freshness check or file hash proves neither instruction loading nor application. A self-report or generated receipt alone cannot establish qualification. Reuse available actual host/tool records and existing Guardian or acceptance checks. If no independent reviewer or enforcement exists, say so. If the required instructions are inaccessible, recover them or restrict affected substantive work, preserving safe independent activity. No new daemon, required service, per-task questionnaire or blanket permission.
+
+At significant continuation decisions, perform the proactive strategic assessment in SPEC-266 and PROJECT.md before committing to the next affected increment. Surface material recommendations when actionable, use Bureau assistance only to the extent actually performed, and retain the established authorization process for strategic changes. Routine edits do not require a separate strategic meeting or report.
 
 ## 5. Environment and verified commands
 

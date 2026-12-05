@@ -1,6 +1,6 @@
 # TESTING.md — Intelligent Testing, Validation & Regression Strategy
 
-<!-- AGENTIQUE AI | Specific Living Testing Strategy Template | v1.1.0 -->
+<!-- AGENTIQUE AI | Specific Living Testing Strategy Template | v1.2.0 -->
 <!-- Adopt in the target project. Resolve applicable placeholders using actual requirements, source, tests, environments and authorized evidence. Unconfigured entries are not tests, successful results or permissions. -->
 
 ## 1. Testing identity and authority
@@ -399,6 +399,8 @@ Use the established RoadMap, RoadMapGuardian and Bureau controls where they exis
 | `{{CONTROL_REFERENCE}}` | `{{REQUIRED_EVIDENCE}}` | `{{QUALIFICATION_ROLE}}` | `{{REMAINING_CONDITION}}` |
 
 Distinguish self-executed tests, automated conformity checks, delegated technical review, independent qualification, actual certification and release authorization. Never invent separate reviewers, certificates, approval signatures or executed controls.
+
+For qualification of AGENTIQUE AI itself, use actual authorized host entry paths and representative project work or controlled scenarios, not only XML validation or file checks. Exercise applicable fresh entry and resumed context recovery, relevant instruction use before affected work, a meaningful stagnation or integration-debt signal that warrants a timely recommendation without a status request, and truthful handling of absent separate Bureau execution. Include a relevant negative case such as missing required instructions or an attempted out-of-scope change, with safe expected behavior; use isolated non-destructive tests. Record exact adopted revision, host/model when observable, task conditions, actual retrieval/discovery and observable responses or operations, expected and actual outcomes, evaluator identity/type and limitations. A self-reported PASS, illustrative transcript or successful one-off read is not behavioral qualification. Report unexecuted scenarios and lack of independence; do not claim all future sessions are qualified. Reuse equivalent existing evidence and execute only the smallest relevant set at adoption, material host/instruction changes or actual deviations; no mandatory repeated product test suite or new testing infrastructure.
 
 Selective testing must preserve mandatory applicable requirements. A blocked control remains blocked until the actual resolution and required re-evaluation. Do not grant a full PASS by averaging unrelated successful results or omitting a failed mandatory condition.
 
